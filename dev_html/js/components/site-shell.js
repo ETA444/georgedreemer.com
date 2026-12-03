@@ -759,12 +759,12 @@
         /* Breadcrumbs: Home is a link; Work/Education open their nav sheet. */
         if (current && currentID !== "home") {
         const list = $("[data-gd-breadcrumb]");
-        const items = [{ label: "Home", href: routes.get("home")?.href || "/" }];
+        const items = [{ label: T("Home"), href: routes.get("home")?.href || "/" }];
 
         if (current.group === "work") {
-            items.push({ label: "Work", open: "work" });
+            items.push({ label: T("Work"), open: "work" });
         } else if (current.group === "education") {
-            items.push({ label: "Education", open: "education" });
+            items.push({ label: T("Education"), open: "education" });
         }
 
         items.push({ label: current.label });
