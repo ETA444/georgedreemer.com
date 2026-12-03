@@ -28,7 +28,8 @@ All translations are machine-generated drafts for the owner's review.
   complete; the build fails on any untranslated string.
 - Translated pages drop the English JSON-LD, set `lang`/`dir`, a self canonical,
   `og:locale` and hreflang links, and keep pointing to the English Markdown twin.
-  RTL pages also load `css/rtl.css`.
+  RTL pages also load `css/rtl.css` and their script fonts from Google Fonts
+  (Hebrew: Heebo + Frank Ruhl Libre; Arabic: IBM Plex Sans Arabic + Noto Naskh Arabic).
 - At runtime `js/components/i18n.js` translates the shell, links shell routes to
   the translated page when it exists (English otherwise), and feeds the
   floating language button (js/components/corner-tools.js, bottom-left). "Ein od milvado" appears only in the Hebrew footer.
