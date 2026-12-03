@@ -5,6 +5,7 @@ Hand-written static site for georgedreemer.com (HTML/CSS/JS + PHP shell, cPanel 
 
 ## Commands (repository root)
 - Everything: `bash scripts/build-all.sh`
+- Translations (pages, hreflang, UI strings): `.venv-markdown/bin/python scripts/build-i18n.py` (`--check`; `--extract <lang> <page>` adds missing strings to a catalog)
 - Markdown twins + manifest: `bash scripts/build-markdown.sh` (`--check` to verify freshness)
 - llms.txt + llms-full.txt + deploy snippets: `python3 scripts/build-llms.py`
 - Schema check / repair / publish: `python3 scripts/schema.py` (`--fix`, `--embed`, `--write`)
@@ -12,10 +13,11 @@ Hand-written static site for georgedreemer.com (HTML/CSS/JS + PHP shell, cPanel 
 - Tests: `.venv-markdown/bin/python -m unittest discover -s tests`
 
 ## Source of truth
-- Page content: `dev_html/**/*.html` (edit these).
+- Page content: `dev_html/**/*.html` (edit these), except the language folders below.
+- Translations: `i18n/pages/<lang>/<page>.json` and `i18n/ui/<lang>.json` map English text to translated text; `i18n/keep.txt` lists names that stay as written. Translations are machine-generated drafts until the owner reviews them.
 - Structured data: `seo/schema/<page>_schema.json` (edit these, then `schema.py --embed --write`; never edit the JSON-LD inside the HTML).
 - AI guide: `seo/llms.txt` (hand-written).
-- Generated, never edit by hand: `build/markdown/*`, `build/agent/*`, `build/reports/*`.
+- Generated, never edit by hand: `build/markdown/*`, `build/agent/*`, `build/reports/*`, `dev_html/<lang>/*` (nl, fr, de, he, ar, bg, ru, zh), `dev_html/js/components/i18n-data.js`, and the `i18n:hreflang` block in English page heads.
 
 Pages:
 - `dev_html/education/bachelors.html` -> `education/bachelors.md`
@@ -32,6 +34,7 @@ Pages:
 - Never write dates (years or month names) in site prose. `build-llms.py` fails on them in llms.txt; the other builds flag them. Private details (contact, salary, visa, employment dates) never go into public files.
 - Every number or claim on a page is the owner's own and is treated as fact; do not rewrite or "improve" claims.
 - Run `bash scripts/build-all.sh` before every commit; commit sources and generated files together.
+- Translations keep names, product names, metrics and links exactly as in English; Markdown twins, llms files, cv.json and faq.md stay English.
 - `public_html/` is a server mirror synced by `scripts/cpanel-sync.sh` (it pulls with `--delete`; never generate into it).
 
 ## Data contract for assistants and job-search agents
