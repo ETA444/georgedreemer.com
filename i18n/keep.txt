@@ -1,0 +1,45 @@
+# Strings build-i18n.py never translates: names, brands, institutions,
+# official credential and degree titles, mottos. One per line, exact text.
+Creatio Perpetua.
+DataSafari
+CryptoPandemic
+SkipSchoolMakeMoney
+DREEMCORP
+thoughtbubble
+DataCamp
+Python
+SQL
+CI/CD
+GPA 8 / 10
+GPA 3.81 / 4.0
+University of Groningen
+Hampshire College
+MSc Marketing Analytics & Data Science
+BA Marketing & Business
+Professional Data Scientist
+Associate Data Scientist
+Google Analytics for Beginners
+Google Skillshop
+Google Analytics
+TOEFL iBT
+Educational Testing Service
+C1 Advanced (CAE)
+Cambridge Assessment English
+Valley Venture Mentors
+VVM Startup Accelerator Award
+Grinspoon Entrepreneurship Initiative
+RYLA Award (RYLArian)
+RYLA Debate Winner Award
+Rotary International
+Rotary Bourgas-Pyrgos
+Rotaract "Plovdiv-Puldin"
+Seed Fund for Innovation
+UMass Entrepreneurship Club
+Berthiaume Student Innovators
+Giving Back
+Adobe Illustrator
+Adobe Photoshop
+Adobe Premiere Pro
+Adobe After Effects
+Adobe Audition
+Adobe Dreamweaver
