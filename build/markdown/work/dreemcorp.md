@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/work/dreemcorp"
 markdown_url: "https://georgedreemer.com/work/dreemcorp.md"
 language: "en"
 source: "dev_html/work/dreemcorp.html"
-source_sha256: "7d54c08adadeb576a4fb363a024aced4fe8da12a7774eefa2d92e5572c573888"
+source_sha256: "d4aa806a7bc4a9198a0ea4189e3113c8b6cc1f07f3b3954cc8e1574b06a12c9a"
 ---
 
 # DREEMCORP — Creative Studio & Venture Lab

@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/work/cryptopandemic"
 markdown_url: "https://georgedreemer.com/work/cryptopandemic.md"
 language: "en"
 source: "dev_html/work/cryptopandemic.html"
-source_sha256: "15c48bc163ae0d1a92a426e246b7fb36c58edb0696f298f44e6242aa2d74e612"
+source_sha256: "3f5c88225381f1ff35b97c788e543c2b5d2eb4b8f32e07704afc5bda8eaacb10"
 ---
 
 # CryptoPandemic — Web3 Marketing & On-Chain Analytics on Solana

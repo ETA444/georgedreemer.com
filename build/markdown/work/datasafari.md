@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/work/datasafari"
 markdown_url: "https://georgedreemer.com/work/datasafari.md"
 language: "en"
 source: "dev_html/work/datasafari.html"
-source_sha256: "60ea192d48ca0c9700b04afbd8a9eb7d615933fa91a677bede8ddcc300ad30cc"
+source_sha256: "11f0bd9a6de54e3f0859167e0a25fdd2d5f6326a2e4c1f889f1fe3ec1577171f"
 ---
 
 # DataSafari — Open-Source Python Library for Data Science
