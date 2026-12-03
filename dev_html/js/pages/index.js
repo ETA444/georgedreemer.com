@@ -1,5 +1,5 @@
 // global
-import '../site.js?v=6';
+import '../site.js?v=7';
 
 // components
 import '../components/hero.js?v=2'; // used for the hero section
