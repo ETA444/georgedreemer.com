@@ -116,11 +116,17 @@ def is_ref(node):
     return "@id" in node and "@type" not in node
 
 
+# Language folders written by scripts/build-i18n.py (keep in sync with its LANGS).
+I18N_DIRS = {"nl", "fr", "de", "he", "ar", "bg", "ru", "zh"}
+
+
 def discover():
     pages = {}
     for f in sorted(SRC.rglob("*.html")):
         rel = f.relative_to(SRC)
         if any(x.lower() == "archive" or x.startswith(".") for x in rel.parts):
+            continue
+        if rel.parts[0] in I18N_DIRS:  # generated translations carry no JSON-LD
             continue
         stem = rel.with_suffix("").as_posix()
         route = "/" if stem == "index" else "/" + stem
