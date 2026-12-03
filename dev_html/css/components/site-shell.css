@@ -1742,6 +1742,75 @@ html:not([dir="rtl"]) .gd-corner__name[dir="rtl"] {
     }
 }
 
+/* Ask trigger: stacked AI marks that crossfade. */
+.gd-corner__marks {
+    position: relative;
+    display: block;
+    width: 20px;
+    height: 20px;
+}
+
+.gd-corner__mark {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    opacity: 0;
+    transition: opacity 600ms ease;
+}
+
+.gd-corner__mark[data-on] {
+    opacity: 1;
+}
+
+.gd-shell .gd-corner__mark svg {
+    width: 20px;
+    height: 20px;
+}
+
+.gd-corner__logo {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    color: var(--gd-text);
+}
+
+.gd-shell .gd-corner__link .gd-corner__logo svg {
+    width: 18px;
+    height: 18px;
+    color: var(--gd-text);
+}
+
+.gd-corner__toast {
+    position: absolute;
+    bottom: calc(100% + var(--gd-s2));
+    inset-inline-end: 0;
+    width: max-content;
+    max-width: min(18rem, calc(100vw - var(--gd-s6)));
+    margin: 0;
+    padding: var(--gd-s2) var(--gd-s3);
+    border: 1px solid var(--gd-border);
+    border-radius: var(--gd-radius);
+    background: var(--gd-raised);
+    color: var(--gd-text);
+    font-size: var(--gd-xs);
+    font-weight: 700;
+    box-shadow: var(--gd-shadow);
+    animation: gd-corner-pop 200ms ease-out both;
+}
+
+.gd-corner__toast[hidden] {
+    display: none;
+}
+
+/* While the panel is open the toast sits beside the button, not over the list. */
+.gd-corner[data-open] .gd-corner__toast {
+    bottom: 0;
+    inset-inline-end: calc(100% + var(--gd-s2));
+}
+
 .gd-corner__prompt {
     margin: var(--gd-s2) var(--gd-s2) var(--gd-s1);
     color: var(--gd-muted);
@@ -1808,6 +1877,8 @@ html:not([dir="rtl"]) .gd-corner__name[dir="rtl"] {
     .gd-corner__panel,
     .gd-corner__list li,
     .gd-corner__flag,
+    .gd-corner__mark,
+    .gd-corner__toast,
     .gd-shell .gd-corner__button {
         animation: none !important;
         transition: none !important;
