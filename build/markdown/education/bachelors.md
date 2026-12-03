@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/education/bachelors"
 markdown_url: "https://georgedreemer.com/education/bachelors.md"
 language: "en"
 source: "dev_html/education/bachelors.html"
-source_sha256: "694fc1b45a8795b06bdd426ccab69fb130a54701e0f634ecfd669ae8cb035b00"
+source_sha256: "5c67080d53d73601998fa852cfe0ac9eb596ea8b0807491df29504fd78829754"
 ---
 
 # BA Marketing & Business — Hampshire College
