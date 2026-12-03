@@ -197,6 +197,11 @@ RewriteCond %{REQUEST_URI} ^\/(js\/(main\.js|bootstrap\.min\.js)|css\/([0-9a-f]+
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*)$ ncsitebuilder/$1 [L,QSA]
 
+# Prevent CORS errors on images
+<FilesMatch "\.(svg|png|jpe?g|webp|gif)$">
+  Header set Access-Control-Allow-Origin "*"
+</FilesMatch>
+
 #### CUSTOM RULES END ####
 
 #### PERSISTENT CONTENT ####
