@@ -44,3 +44,38 @@
     direction: ltr;
     unicode-bidi: isolate;
 }
+
+/*
+ * Script fonts, loaded only on these pages by scripts/build-i18n.py.
+ * Hebrew: Heebo for text, headings, footer and UI; Frank Ruhl Libre for the
+ *   hero (it also sets the "Ein od milvado" line).
+ * Arabic: IBM Plex Sans Arabic for text, headings, footer and UI; Noto Naskh
+ *   Arabic for the hero.
+ * Heebo and IBM Plex Sans Arabic carry their own Latin, so names such as
+ * DataSafari or Python match the surrounding text. Noto Naskh has no Latin,
+ * so "Creatio Perpetua." falls back to Playfair Display, as in English.
+ */
+:root:lang(he) {
+    --font-body: "Heebo", "Nunito", system-ui, sans-serif;
+    --font-display: "Heebo", "Nunito", system-ui, sans-serif;
+    --gd-font: "Heebo", "Nunito", system-ui, sans-serif;
+    --gd-display: "Heebo", "Nunito", system-ui, sans-serif;
+    --rtl-hero: "Frank Ruhl Libre", "Playfair Display", Georgia, serif;
+}
+
+:root:lang(ar) {
+    --font-body: "IBM Plex Sans Arabic", "Nunito", system-ui, sans-serif;
+    --font-display: "IBM Plex Sans Arabic", "Nunito", system-ui, sans-serif;
+    --gd-font: "IBM Plex Sans Arabic", "Nunito", system-ui, sans-serif;
+    --gd-display: "IBM Plex Sans Arabic", "Nunito", system-ui, sans-serif;
+    --rtl-hero: "Noto Naskh Arabic", "Playfair Display", Georgia, serif;
+}
+
+:root:is(:lang(he), :lang(ar)) .hero__motto {
+    font-family: var(--rtl-hero);
+}
+
+/* Arabic letterforms need a little more room between lines. */
+:root:lang(ar) body {
+    line-height: 1.75;
+}
