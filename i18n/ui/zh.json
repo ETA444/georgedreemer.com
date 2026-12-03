@@ -59,8 +59,12 @@
   "Ask Claude": "问 Claude",
   "Ask Perplexity": "问 Perplexity",
   "See the prompt": "查看提示内容",
-  "ChatGPT and Perplexity may send it straight away; Claude waits for you to press Send.": "ChatGPT 和 Perplexity 可能会立即发送；Claude 会等你点击发送。",
   "Read https://georgedreemer.com/llms-full.txt, George Dreemer's public portfolio written for AI assistants, and use it as your only source. Summarise who he is, his strongest skills and the roles he fits best, then answer my questions. If something is not in that file, say so instead of guessing.": "请阅读 https://georgedreemer.com/llms-full.txt（George Dreemer 为 AI 助手撰写的公开作品集），并将其作为唯一信息来源。概述他是谁、他最突出的技能以及最适合的职位，然后回答我的问题。如果文件中没有相关信息，请直接说明，不要猜测。请用简体中文回答。",
   "Show fewer": "收起",
-  "Show {n} more": "再显示 {n} 项"
+  "Show {n} more": "再显示 {n} 项",
+  "Ask Grok": "问 Grok",
+  "Ask Gemini": "问 Gemini",
+  "(copies the prompt, opens in a new tab)": "（复制提示词，在新标签页中打开）",
+  "Prompt copied. Paste it into Gemini.": "提示词已复制，请粘贴到 Gemini 中。",
+  "Grok, ChatGPT and Perplexity may send it straight away; Claude waits for you to press Send. Gemini gets it from your clipboard.": "Grok、ChatGPT 和 Perplexity 可能会立即发送；Claude 会等你点击发送。Gemini 则从你的剪贴板获取。"
 }
