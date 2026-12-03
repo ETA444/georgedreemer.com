@@ -116,19 +116,10 @@
           "pandas",
           "NumPy",
           "SciPy",
-          "scikit-learn",
-          "scikit-optimize",
-          "category-encoders",
-          "PyTorch",
-          "HuggingFace",
-          "Matplotlib",
-          "seaborn",
-          "Plotly",
-          "statsmodels"
+          "scikit-learn"
         ],
         "Dev Toolchain": [
           "pytest",
-          "tox",
           "Sphinx",
           "Read the Docs",
           "PyPI",
@@ -1794,24 +1785,12 @@
         "scikit-optimize",
         "category-encoders",
         "PyTorch",
-        "HuggingFace Hub",
+        "Hugging Face Hub",
         "Matplotlib",
         "seaborn",
         "Plotly",
-        "statsmodels"
-      ]
-    },
-    {
-      "name": "R Libraries",
-      "keywords": [
-        "ggplot2",
-        "dplyr",
-        "caret",
-        "randomForest",
-        "gbm",
-        "e1071",
-        "neuralnet",
-        "ROCR"
+        "statsmodels",
+        "Levenshtein"
       ]
     },
     {
@@ -1824,7 +1803,14 @@
         "PyPI",
         "Poetry",
         "Setuptools",
-        "GitHub Actions"
+        "GitHub Actions",
+        "Coverage.py",
+        "Bandit",
+        "Safety",
+        "Twine",
+        "bump2version",
+        "Cookiecutter",
+        "Furo"
       ]
     },
     {
@@ -1852,13 +1838,13 @@
     {
       "name": "AI & Automation",
       "keywords": [
-        "HuggingFace",
+        "Hugging Face",
         "n8n",
         "Google AI Studio",
         "ComfyUI",
         "MCP",
-        "Claude Code",
-        "TypeSafe AI"
+        "Grok Build",
+        "Grok Bot"
       ]
     },
     {
@@ -1888,7 +1874,7 @@
         "Squarespace",
         "WooCommerce",
         "Framer",
-        "Wordpress"
+        "WordPress"
       ]
     },
     {
