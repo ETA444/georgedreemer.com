@@ -1,0 +1,46 @@
+/*
+ * Right-to-left fixes (Hebrew, Arabic). Linked only by RTL pages that
+ * scripts/build-i18n.py generates, so left-to-right pages are untouched.
+ * Flex/grid rows and logical properties already mirror on their own.
+ */
+
+[dir="rtl"] body {
+    text-align: right;
+}
+
+/* Directional chevrons point the other way. */
+[dir="rtl"] .gd-shell [data-gd-icon="chevron-left"] svg,
+[dir="rtl"] .gd-shell [data-gd-icon="chevron-right"] svg {
+    transform: scaleX(-1);
+}
+
+/* Credential bullets: dot on the right. */
+[dir="rtl"] .credential-card__bullets li {
+    padding-left: 0;
+    padding-right: 0.9rem;
+}
+
+[dir="rtl"] .credential-card__bullets li::before {
+    left: auto;
+    right: 0.2rem;
+}
+
+/* Featured work card divider sits between media and text. */
+@media (min-width: 46rem) {
+    [dir="rtl"] .work-card--featured .work-card__media {
+        border-right: 0;
+        border-left: 1px solid var(--color-divider);
+    }
+}
+
+/* Latin names, URLs and numbers stay readable inside RTL text. */
+[dir="rtl"] .stack-badge__name,
+[dir="rtl"] .gd-corner__prompt p {
+    unicode-bidi: plaintext;
+}
+
+/* Reader counter reads "1/5", not "5/1". */
+[dir="rtl"] .gd-reader__count {
+    direction: ltr;
+    unicode-bidi: isolate;
+}
