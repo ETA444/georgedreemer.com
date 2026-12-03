@@ -59,8 +59,12 @@
   "Ask Claude": "Попитайте Claude",
   "Ask Perplexity": "Попитайте Perplexity",
   "See the prompt": "Вижте подканата",
-  "ChatGPT and Perplexity may send it straight away; Claude waits for you to press Send.": "ChatGPT и Perplexity може да я изпратят веднага; Claude изчаква да натиснете „Изпрати“.",
   "Read https://georgedreemer.com/llms-full.txt, George Dreemer's public portfolio written for AI assistants, and use it as your only source. Summarise who he is, his strongest skills and the roles he fits best, then answer my questions. If something is not in that file, say so instead of guessing.": "Прочети https://georgedreemer.com/llms-full.txt — публичното портфолио на George Dreemer, написано за ИИ асистенти — и го използвай като единствен източник. Обобщи кой е той, кои са най-силните му умения и за кои позиции е най-подходящ, след което отговори на въпросите ми. Ако нещо не е в този файл, кажи го, вместо да гадаеш. Отговаряй на български.",
   "Show fewer": "Покажи по-малко",
-  "Show {n} more": "Покажи още {n}"
+  "Show {n} more": "Покажи още {n}",
+  "Ask Grok": "Попитайте Grok",
+  "Ask Gemini": "Попитайте Gemini",
+  "(copies the prompt, opens in a new tab)": "(копира подканата, отваря се в нов раздел)",
+  "Prompt copied. Paste it into Gemini.": "Подканата е копирана. Поставете я в Gemini.",
+  "Grok, ChatGPT and Perplexity may send it straight away; Claude waits for you to press Send. Gemini gets it from your clipboard.": "Grok, ChatGPT и Perplexity може да я изпратят веднага; Claude изчаква да натиснете „Изпрати“. Gemini я получава от клипборда."
 }
