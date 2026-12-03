@@ -166,6 +166,36 @@ def relative(url: str) -> bool:
     return bool(url) and not re.match(r"^(?:[a-z][a-z0-9+.-]*:|//|/|#|\{)", url, flags=re.I)
 
 
+RTL_LETTER = re.compile(r"[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]")
+LATIN_LETTER = re.compile(r"[A-Za-z\u00C0-\u024F]")
+NEUTRAL = re.compile(r"[^\w\s]|\d")
+INLINE_TAGS = {"span", "a", "strong", "em", "b", "i", "small", "abbr", "cite", "time", "bdi", "mark", "q", "sup", "sub", "label"}
+
+
+def isolate_latin(main) -> None:
+    """RTL pages: give left-to-right runs their own direction.
+
+    A Latin-only inline element next to punctuation (\"Creatio Perpetua.\",
+    \"Web3\", \"1,000+\", \"Bash / Zsh\") otherwise has its trailing marks
+    flipped to the wrong side by the bidi algorithm. The outermost such
+    element gets dir="ltr", which HTML also isolates (unicode-bidi: isolate).
+    It is an attribute, so scripts that rewrite textContent keep it.
+    """
+    if not main:
+        return
+    for el in main.find_all(INLINE_TAGS):
+        if el.has_attr("dir") or any(p.name in SKIP_TAGS for p in el.parents):
+            continue
+        text = el.get_text(" ", strip=True)
+        if not text or RTL_LETTER.search(text) or not LATIN_LETTER.search(text) or not NEUTRAL.search(text):
+            continue
+        parent = el.parent
+        while parent is not None and parent.name in INLINE_TAGS and not RTL_LETTER.search(parent.get_text(" ", strip=True)):
+            el, parent = parent, parent.parent   # climb to the outermost LTR-only inline wrapper
+        if not el.has_attr("dir"):
+            el["dir"] = "ltr"
+
+
 def render(key: str, lang: str, catalog: dict, published: dict[str, list[str]]) -> tuple[str, list[str]]:
     source = with_hreflang((SRC / f"{key}.html").read_text("utf-8"), key, [])
     soup = BeautifulSoup(source, "html.parser")
@@ -210,6 +240,7 @@ def render(key: str, lang: str, catalog: dict, published: dict[str, list[str]]) 
                 if target in published.get(lang, []):
                     tag[attr] = f"/{lang}{value if value != '/' else '/'}"
     if info["dir"] == "rtl":
+        isolate_latin(soup.find("main"))
         last_css = head.find_all("link", rel="stylesheet")[-1]
         last_css.insert_after(soup.new_tag("link", rel="stylesheet", href=depth + ("../" * key.count("/")) + "css/rtl.css"))
 
