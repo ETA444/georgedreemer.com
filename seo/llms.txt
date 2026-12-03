@@ -52,15 +52,14 @@ https://georgedreemer.com/robots.txt
 ## Stack
 
 - Code: Python, R, PHP, JavaScript, HTML, CSS, Bash / Zsh, Ruby, SQL, Stata
-- Python Libraries: pandas, NumPy, SciPy, scikit-learn, scikit-optimize, category-encoders, PyTorch, HuggingFace Hub, Matplotlib, seaborn, Plotly, statsmodels
-- R Libraries: ggplot2, dplyr, caret, randomForest, gbm, e1071, neuralnet, ROCR
-- Dev Toolchain: pytest, tox, Sphinx, Read the Docs, PyPI, Poetry, Setuptools, GitHub Actions
+- Python Libraries: pandas, NumPy, SciPy, scikit-learn, scikit-optimize, category-encoders, PyTorch, Hugging Face Hub, Matplotlib, seaborn, Plotly, statsmodels, Levenshtein
+- Dev Toolchain: pytest, tox, Sphinx, Read the Docs, PyPI, Poetry, Setuptools, GitHub Actions, Coverage.py, Bandit, Safety, Twine, bump2version, Cookiecutter, Furo
 - Databases: MySQL, SQLite, PostgreSQL
 - Dev Tools & IDEs: VS Code, Jupyter, Colab, RStudio, SPSS, DataSpell, KNIME, Git, GitHub
-- AI & Automation: HuggingFace, n8n, Google AI Studio, ComfyUI, MCP, Claude Code, TypeSafe AI
+- AI & Automation: Hugging Face, n8n, Google AI Studio, ComfyUI, MCP, Grok Build, Grok Bot
 - Web3 & On-Chain: Solana, NansenAI, DefiLlama, Symbiosis, Pump.fun, StonkFun
 - Platforms & Infra: cPanel, Namecheap, Cloudflare, Azure
-- Web & Commerce: Shopify, Squarespace, WooCommerce, Framer, Wordpress
+- Web & Commerce: Shopify, Squarespace, WooCommerce, Framer, WordPress
 - Design & Creative: Illustrator, Photoshop, Premiere Pro, After Effects, Audition, Dreamweaver, DaVinci Resolve, Affinity Studio, CapCut, Canva, Picsart
 - Marketing & Growth: Google Analytics, Meta Ads, TikTok Ads, Snapchat Ads, X Ads, YouTube Studio, Mailchimp, Buffer, Telegram, Discord
 
