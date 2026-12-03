@@ -59,8 +59,12 @@
   "Ask Claude": "Claude fragen",
   "Ask Perplexity": "Perplexity fragen",
   "See the prompt": "Prompt anzeigen",
-  "ChatGPT and Perplexity may send it straight away; Claude waits for you to press Send.": "ChatGPT und Perplexity senden ihn eventuell sofort; Claude wartet, bis du auf Senden drückst.",
   "Read https://georgedreemer.com/llms-full.txt, George Dreemer's public portfolio written for AI assistants, and use it as your only source. Summarise who he is, his strongest skills and the roles he fits best, then answer my questions. If something is not in that file, say so instead of guessing.": "Lies https://georgedreemer.com/llms-full.txt, das öffentliche Portfolio von George Dreemer, das für KI-Assistenten geschrieben ist, und nutze es als einzige Quelle. Fasse zusammen, wer er ist, was seine stärksten Fähigkeiten sind und welche Rollen am besten zu ihm passen, und beantworte dann meine Fragen. Wenn etwas nicht in dieser Datei steht, sag das, statt zu raten. Antworte auf Deutsch.",
   "Show fewer": "Weniger anzeigen",
-  "Show {n} more": "{n} weitere anzeigen"
+  "Show {n} more": "{n} weitere anzeigen",
+  "Ask Grok": "Grok fragen",
+  "Ask Gemini": "Gemini fragen",
+  "(copies the prompt, opens in a new tab)": "(kopiert den Prompt, öffnet in neuem Tab)",
+  "Prompt copied. Paste it into Gemini.": "Prompt kopiert. Füge ihn in Gemini ein.",
+  "Grok, ChatGPT and Perplexity may send it straight away; Claude waits for you to press Send. Gemini gets it from your clipboard.": "Grok, ChatGPT und Perplexity senden ihn eventuell sofort; Claude wartet, bis du auf Senden drückst. Gemini bekommt ihn über deine Zwischenablage."
 }
