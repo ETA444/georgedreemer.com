@@ -166,6 +166,14 @@ def relative(url: str) -> bool:
     return bool(url) and not re.match(r"^(?:[a-z][a-z0-9+.-]*:|//|/|#|\{)", url, flags=re.I)
 
 
+# Script fonts for right-to-left pages (rules live in css/rtl.css).
+RTL_FONTS = {
+    "he": "https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700"
+          "&family=Heebo:wght@300;400;500;600;700;800&display=swap",
+    "ar": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700"
+          "&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap",
+}
+
 RTL_LETTER = re.compile(r"[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]")
 LATIN_LETTER = re.compile(r"[A-Za-z\u00C0-\u024F]")
 NEUTRAL = re.compile(r"[^\w\s]|\d")
@@ -242,7 +250,10 @@ def render(key: str, lang: str, catalog: dict, published: dict[str, list[str]]) 
     if info["dir"] == "rtl":
         isolate_latin(soup.find("main"))
         last_css = head.find_all("link", rel="stylesheet")[-1]
-        last_css.insert_after(soup.new_tag("link", rel="stylesheet", href=depth + ("../" * key.count("/")) + "css/rtl.css"))
+        rtl_css = soup.new_tag("link", rel="stylesheet", href=depth + ("../" * key.count("/")) + "css/rtl.css")
+        last_css.insert_after(rtl_css)
+        if lang in RTL_FONTS:  # this language's script fonts only; Google serves unicode-range subsets
+            rtl_css.insert_before(soup.new_tag("link", rel="stylesheet", href=RTL_FONTS[lang]))
 
     html = str(soup)
     langs = [c for c in TRANSLATED if key in published.get(c, [])]
