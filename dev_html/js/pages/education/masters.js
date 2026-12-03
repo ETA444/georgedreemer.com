@@ -1,5 +1,5 @@
 // global
-import '../../site.js?v=5';
+import '../../site.js?v=6';
 
 // components
 import '../../components/stat-counter.js';
