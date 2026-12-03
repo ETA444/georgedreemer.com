@@ -9,7 +9,7 @@
       "markdown_url": "https://georgedreemer.com/education/bachelors.md",
       "language": "en",
       "source": "dev_html/education/bachelors.html",
-      "source_sha256": "694fc1b45a8795b06bdd426ccab69fb130a54701e0f634ecfd669ae8cb035b00",
+      "source_sha256": "5c67080d53d73601998fa852cfe0ac9eb596ea8b0807491df29504fd78829754",
       "output": "education/bachelors.md",
       "characters": 12874,
       "words": 1643,
@@ -184,7 +184,7 @@
       "markdown_url": "https://georgedreemer.com/education/masters.md",
       "language": "en",
       "source": "dev_html/education/masters.html",
-      "source_sha256": "3caaede0a90fe3023aecf43f698d7d4706d0eeebf5c870b9e6d2367639711cc6",
+      "source_sha256": "c3e49b1ba5915def9a5aff7179e888f99cbf29025d0b83e06071d19308366d1c",
       "output": "education/masters.md",
       "characters": 44025,
       "words": 5219,
@@ -549,10 +549,10 @@
       "markdown_url": "https://georgedreemer.com/index.md",
       "language": "en",
       "source": "dev_html/index.html",
-      "source_sha256": "f51e8fd6ff92634848c259a0fa32ec4eda7d8130fac1950c1b0f5ef2549f11e6",
+      "source_sha256": "2354420e7661a3eca38d0e9ad0ba977f5d7adc22b199edfdf162256ae102cc2d",
       "output": "index.md",
-      "characters": 15981,
-      "words": 1993,
+      "characters": 15979,
+      "words": 1992,
       "headings": [
         {
           "level": 1,
@@ -572,11 +572,6 @@
         {
           "level": 3,
           "text": "Python Libraries",
-          "id": null
-        },
-        {
-          "level": 3,
-          "text": "R Libraries",
           "id": null
         },
         {
@@ -627,36 +622,6 @@
         {
           "level": 2,
           "text": "Languages",
-          "id": null
-        },
-        {
-          "level": 2,
-          "text": "Work",
-          "id": null
-        },
-        {
-          "level": 3,
-          "text": "DataSafari",
-          "id": null
-        },
-        {
-          "level": 3,
-          "text": "CryptoPandemic",
-          "id": null
-        },
-        {
-          "level": 3,
-          "text": "SkipSchoolMakeMoney",
-          "id": null
-        },
-        {
-          "level": 3,
-          "text": "DREEMCORP",
-          "id": null
-        },
-        {
-          "level": 3,
-          "text": "thoughtbubble",
           "id": null
         },
         {
@@ -803,6 +768,36 @@
           "level": 3,
           "text": "Giving Back",
           "id": null
+        },
+        {
+          "level": 2,
+          "text": "Work",
+          "id": null
+        },
+        {
+          "level": 3,
+          "text": "DataSafari",
+          "id": null
+        },
+        {
+          "level": 3,
+          "text": "CryptoPandemic",
+          "id": null
+        },
+        {
+          "level": 3,
+          "text": "SkipSchoolMakeMoney",
+          "id": null
+        },
+        {
+          "level": 3,
+          "text": "DREEMCORP",
+          "id": null
+        },
+        {
+          "level": 3,
+          "text": "thoughtbubble",
+          "id": null
         }
       ],
       "sections": [
@@ -822,11 +817,6 @@
           "url": "https://georgedreemer.com/#stack"
         },
         {
-          "id": "work",
-          "label": "Work",
-          "url": "https://georgedreemer.com/#work"
-        },
-        {
           "id": "education",
           "label": "Education",
           "url": "https://georgedreemer.com/#education"
@@ -835,6 +825,11 @@
           "id": "recognition",
           "label": "Recognition",
           "url": "https://georgedreemer.com/#recognition"
+        },
+        {
+          "id": "work",
+          "label": "Work",
+          "url": "https://georgedreemer.com/#work"
         }
       ],
       "media_counts": {
@@ -849,7 +844,7 @@
       "markdown_url": "https://georgedreemer.com/work/cryptopandemic.md",
       "language": "en",
       "source": "dev_html/work/cryptopandemic.html",
-      "source_sha256": "e572a51b74af906f82871d67cd0af5ef6b55b7f4a2320d2f41a48a15a7df00f2",
+      "source_sha256": "15c48bc163ae0d1a92a426e246b7fb36c58edb0696f298f44e6242aa2d74e612",
       "output": "work/cryptopandemic.md",
       "characters": 14371,
       "words": 1883,
@@ -1047,10 +1042,10 @@
       "markdown_url": "https://georgedreemer.com/work/datasafari.md",
       "language": "en",
       "source": "dev_html/work/datasafari.html",
-      "source_sha256": "5fde578eccd5ebc604d901cf7fd933735fe860c969a6f3a95fc4277a3663d23f",
+      "source_sha256": "60ea192d48ca0c9700b04afbd8a9eb7d615933fa91a677bede8ddcc300ad30cc",
       "output": "work/datasafari.md",
-      "characters": 29167,
-      "words": 3741,
+      "characters": 29044,
+      "words": 3723,
       "headings": [
         {
           "level": 1,
@@ -1299,7 +1294,7 @@
       "markdown_url": "https://georgedreemer.com/work/dreemcorp.md",
       "language": "en",
       "source": "dev_html/work/dreemcorp.html",
-      "source_sha256": "d2686398e2fe9ca592ae8588d1f287d4e2b806fe2c43b9f39706d1640e84ddd2",
+      "source_sha256": "7d54c08adadeb576a4fb363a024aced4fe8da12a7774eefa2d92e5572c573888",
       "output": "work/dreemcorp.md",
       "characters": 15788,
       "words": 1855,
@@ -1542,7 +1537,7 @@
       "markdown_url": "https://georgedreemer.com/work/skipschoolmakemoney.md",
       "language": "en",
       "source": "dev_html/work/skipschoolmakemoney.html",
-      "source_sha256": "37ab6bf414633820a612e1aff7c81ad2ba6b577faee399edec6524841e5ea7e5",
+      "source_sha256": "c39becc8b63d2511962c3ae692205ccef0d9179bc29a78dc189229214bc98c2c",
       "output": "work/skipschoolmakemoney.md",
       "characters": 29880,
       "words": 3256,
@@ -1750,7 +1745,7 @@
       "markdown_url": "https://georgedreemer.com/work/thoughtbubble.md",
       "language": "en",
       "source": "dev_html/work/thoughtbubble.html",
-      "source_sha256": "aee7befceb2b388986641c923d0d7f6bf54b10953e59d9f8467b21a157ee8408",
+      "source_sha256": "e9c9f4544f24f71325e8a9fa75d55e1bb8f1e24a3c612dde36cbeb0b470e910d",
       "output": "work/thoughtbubble.md",
       "characters": 11906,
       "words": 1752,
