@@ -59,8 +59,12 @@
   "Ask Claude": "לשאול את Claude",
   "Ask Perplexity": "לשאול את Perplexity",
   "See the prompt": "להצגת ההנחיה",
-  "ChatGPT and Perplexity may send it straight away; Claude waits for you to press Send.": "ChatGPT ו-Perplexity עשויים לשלוח אותה מיד; Claude ממתין שתלחצו על שליחה.",
   "Read https://georgedreemer.com/llms-full.txt, George Dreemer's public portfolio written for AI assistants, and use it as your only source. Summarise who he is, his strongest skills and the roles he fits best, then answer my questions. If something is not in that file, say so instead of guessing.": "קרא את https://georgedreemer.com/llms-full.txt, תיק העבודות הציבורי של George Dreemer שנכתב עבור עוזרי בינה מלאכותית, והשתמש בו כמקור היחיד. סכם מי הוא, מהם כישוריו החזקים ואילו תפקידים מתאימים לו ביותר, ואז ענה על שאלותיי. אם משהו לא מופיע בקובץ, אמור זאת במקום לנחש. ענה בעברית.",
   "Show fewer": "הצגת פחות",
-  "Show {n} more": "הצגת {n} נוספים"
+  "Show {n} more": "הצגת {n} נוספים",
+  "Ask Grok": "לשאול את Grok",
+  "Ask Gemini": "לשאול את Gemini",
+  "(copies the prompt, opens in a new tab)": "(מעתיק את ההנחיה, נפתח בכרטיסייה חדשה)",
+  "Prompt copied. Paste it into Gemini.": "ההנחיה הועתקה. הדביקו אותה ב-Gemini.",
+  "Grok, ChatGPT and Perplexity may send it straight away; Claude waits for you to press Send. Gemini gets it from your clipboard.": "Grok, ChatGPT ו-Perplexity עשויים לשלוח אותה מיד; Claude ממתין שתלחצו על שליחה. Gemini מקבל אותה מהלוח."
 }
