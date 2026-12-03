@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/"
 markdown_url: "https://georgedreemer.com/index.md"
 language: "en"
 source: "dev_html/index.html"
-source_sha256: "f51e8fd6ff92634848c259a0fa32ec4eda7d8130fac1950c1b0f5ef2549f11e6"
+source_sha256: "2354420e7661a3eca38d0e9ad0ba977f5d7adc22b199edfdf162256ae102cc2d"
 ---
 
 # George Dreemer — Data Scientist, Developer and Entrepreneur
@@ -58,7 +58,7 @@ His education spans Europe and the US, with an MSc in Marketing Analytics & Data
 
 - PyTorch
 
-- HuggingFace Hub
+- Hugging Face Hub
 
 - Matplotlib
 
@@ -68,23 +68,7 @@ His education spans Europe and the US, with an MSc in Marketing Analytics & Data
 
 - statsmodels
 
-### R Libraries
-
-- ggplot2
-
-- dplyr
-
-- caret
-
-- randomForest
-
-- gbm
-
-- e1071
-
-- neuralnet
-
-- ROCR
+- Levenshtein
 
 ### Dev Toolchain
 
@@ -103,6 +87,20 @@ His education spans Europe and the US, with an MSc in Marketing Analytics & Data
 - Setuptools
 
 - GitHub Actions
+
+- Coverage.py
+
+- Bandit
+
+- Safety
+
+- Twine
+
+- bump2version
+
+- Cookiecutter
+
+- Furo
 
 ### Databases
 
@@ -134,7 +132,7 @@ His education spans Europe and the US, with an MSc in Marketing Analytics & Data
 
 ### AI & Automation
 
-- HuggingFace
+- Hugging Face
 
 - n8n
 
@@ -144,9 +142,9 @@ His education spans Europe and the US, with an MSc in Marketing Analytics & Data
 
 - MCP
 
-- Claude Code
+- Grok Build
 
-- TypeSafe AI
+- Grok Bot
 
 ### Web3 & On-Chain
 
@@ -182,7 +180,7 @@ His education spans Europe and the US, with an MSc in Marketing Analytics & Data
 
 - Framer
 
-- Wordpress
+- WordPress
 
 ### Design & Creative
 
@@ -241,100 +239,6 @@ His education spans Europe and the US, with an MSc in Marketing Analytics & Data
 - Russian B1
 
 - Hebrew A1
-
-## Work
-
-A curated selection of projects and collaborations that demonstrate my skills, creativity, and problem-solving abilities across various domains.
-
-Data Science
-
-### DataSafari
-
-Complex data science, one function call. An open-source Python library that brings exploration, data preparation, statistical testing, and machine-learning workflows into a consistent, one-line API.
-
-Applied capabilities:
-
-- Statistical Inference
-
-- ML Pipeline Design
-
-- API Design
-
-- CI/CD
-
-[Explore DataSafari](<https://georgedreemer.com/work/datasafari>)
-
-Web3 Analytics
-
-### CryptoPandemic
-
-Cold on-chain analytics. Warm creative storytelling. A Web3 brand engine combining holder research, AI-powered production, and community-native campaigns to turn audience insight into cultural relevance.
-
-Applied capabilities:
-
-- Audience Profiling
-
-- Attribution Analytics
-
-- Generative AI Pipelines
-
-- Narrative Design
-
-[Explore CryptoPandemic](<https://georgedreemer.com/work/cryptopandemic>)
-
-E-commerce
-
-### SkipSchoolMakeMoney
-
-Underground streetwear built into an international e-commerce business: 20+ collections, 12,000+ followers, and 1000s of customers across three continents.
-
-Applied capabilities:
-
-- Product Development
-
-- Guerilla Marketing
-
-- Supply Chain Management
-
-- Performance Analytics
-
-[Explore SkipSchoolMakeMoney](<https://georgedreemer.com/work/skipschoolmakemoney>)
-
-Content Marketing
-
-### DREEMCORP
-
-A creative studio turning raw footage and brand ideas into platform-native content—delivering 100+ assignments for artists, athletes, and consumer brands, with 1M+ views.
-
-Applied capabilities:
-
-- Video Production
-
-- Creative Direction
-
-- Multi-Platform Content
-
-- Client Delivery
-
-[Explore DREEMCORP](<https://georgedreemer.com/work/dreemcorp>)
-
-Full-Stack Development
-
-### thoughtbubble
-
-A knowledge-first social network, built from scratch: UI/UX, back end, and database. After multiple pivots and betas, it evolved to 900 registered users across the US and Europe.
-
-Applied capabilities:
-
-- UI/UX Design
-
-- Back-End Architecture
-
-- Database Architecture
-
-- Visual Identity
-
-[Explore thoughtbubble](<https://georgedreemer.com/work/thoughtbubble>)
 
 ## Academic Degrees
 
@@ -849,3 +753,97 @@ Abilities developed:
 - Networking
 
 - Leadership
+
+## Work
+
+A curated selection of projects and collaborations that demonstrate my skills, creativity, and problem-solving abilities across various domains.
+
+Data Science
+
+### DataSafari
+
+Complex data science, one function call. An open-source Python library that brings exploration, data preparation, statistical testing, and machine-learning workflows into a consistent, one-line API.
+
+Applied capabilities:
+
+- Statistical Inference
+
+- ML Pipeline Design
+
+- API Design
+
+- CI/CD
+
+[Explore DataSafari](<https://georgedreemer.com/work/datasafari>)
+
+Web3 Analytics
+
+### CryptoPandemic
+
+Cold on-chain analytics. Warm creative storytelling. A Web3 brand engine combining holder research, AI-powered production, and community-native campaigns to turn audience insight into cultural relevance.
+
+Applied capabilities:
+
+- Audience Profiling
+
+- Attribution Analytics
+
+- Generative AI Pipelines
+
+- Narrative Design
+
+[Explore CryptoPandemic](<https://georgedreemer.com/work/cryptopandemic>)
+
+E-commerce
+
+### SkipSchoolMakeMoney
+
+Underground streetwear built into an international e-commerce business: 20+ collections, 12,000+ followers, and 1000s of customers across three continents.
+
+Applied capabilities:
+
+- Product Development
+
+- Guerilla Marketing
+
+- Supply Chain Management
+
+- Performance Analytics
+
+[Explore SkipSchoolMakeMoney](<https://georgedreemer.com/work/skipschoolmakemoney>)
+
+Content Marketing
+
+### DREEMCORP
+
+A creative studio turning raw footage and brand ideas into platform-native content—delivering 100+ assignments for artists, athletes, and consumer brands, with 1M+ views.
+
+Applied capabilities:
+
+- Video Production
+
+- Creative Direction
+
+- Multi-Platform Content
+
+- Client Delivery
+
+[Explore DREEMCORP](<https://georgedreemer.com/work/dreemcorp>)
+
+Full-Stack Development
+
+### thoughtbubble
+
+A knowledge-first social network, built from scratch: UI/UX, back end, and database. After multiple pivots and betas, it evolved to 900 registered users across the US and Europe.
+
+Applied capabilities:
+
+- UI/UX Design
+
+- Back-End Architecture
+
+- Database Architecture
+
+- Visual Identity
+
+[Explore thoughtbubble](<https://georgedreemer.com/work/thoughtbubble>)
