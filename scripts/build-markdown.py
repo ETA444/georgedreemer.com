@@ -409,6 +409,11 @@ def convert(path, source, site, keep_anchors=False):
     return head + body + "\n", entry
 
 
+# Language folders written by scripts/build-i18n.py (keep in sync with its LANGS).
+# Twins and llms files stay English; translated pages point to the English twin.
+I18N_DIRS = {"nl", "fr", "de", "he", "ar", "bg", "ru", "zh"}
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.ArgumentDefaultsHelpFormatter
@@ -449,6 +454,7 @@ def main(argv=None):
             part.lower() == "archive" or part.startswith(".")
             for part in x.relative_to(source).parts
         )
+        and x.relative_to(source).parts[0] not in I18N_DIRS
     )
     if not paths:
         p.error("No HTML pages found")
