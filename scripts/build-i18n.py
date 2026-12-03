@@ -104,6 +104,22 @@ def skipped(node) -> bool:
     return False
 
 
+def emphasised_word(node) -> bool:
+    """A short word that is stressed in prose (\"the message <em>is</em> the UI\")."""
+    text = norm(node)
+    return (getattr(node.parent, "name", None) in {"em", "strong", "b", "i"}
+            and text not in KEEP and bool(re.search(r"[^\W\d_]", text)))
+
+
+def code_joiner(node) -> bool:
+    """A short word between two code spans (\"<code>setup.cfg</code> and <code>MANIFEST.in</code>\")."""
+    def code(sib):
+        return getattr(sib, "name", None) == "code"
+    text = norm(node)
+    return (code(node.previous_sibling) and code(node.next_sibling)
+            and text not in KEEP and bool(re.search(r"[^\W\d_]", text)))
+
+
 def segments(soup: BeautifulSoup):
     """Yield (kind, node, attr, english) for every translatable piece."""
     if soup.title and soup.title.string and translatable(soup.title.string):
@@ -116,7 +132,9 @@ def segments(soup: BeautifulSoup):
     if not main:
         return
     for node in main.find_all(string=True):
-        if isinstance(node, Comment) or not translatable(node) or skipped(node):
+        if isinstance(node, Comment) or skipped(node):
+            continue
+        if not (translatable(node) or emphasised_word(node) or code_joiner(node)):
             continue
         yield "text", node, None, norm(node)
     for el in [main, *main.find_all(True)]:
