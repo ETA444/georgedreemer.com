@@ -170,8 +170,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
-				'realm' => 'wbf6129eb679'
+				'hash' => '$2y$10$4Skc8rJBqiPQfHHaPyH.IuaNPnaDPhmth9HY/qdFxtfJ.xKWk12UO',
+				'realm' => 'wbd27ab1a409'
 			)
 		),
 		array(
@@ -190,8 +190,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
-				'realm' => 'wbf6129eb679'
+				'hash' => '$2y$10$4Skc8rJBqiPQfHHaPyH.IuaNPnaDPhmth9HY/qdFxtfJ.xKWk12UO',
+				'realm' => 'wbd27ab1a409'
 			)
 		),
 		array(
@@ -210,8 +210,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
-				'realm' => 'wbf6129eb679'
+				'hash' => '$2y$10$4Skc8rJBqiPQfHHaPyH.IuaNPnaDPhmth9HY/qdFxtfJ.xKWk12UO',
+				'realm' => 'wbd27ab1a409'
 			)
 		),
 		array(
@@ -222,8 +222,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
-				'realm' => 'wbf6129eb679'
+				'hash' => '$2y$10$4Skc8rJBqiPQfHHaPyH.IuaNPnaDPhmth9HY/qdFxtfJ.xKWk12UO',
+				'realm' => 'wbd27ab1a409'
 			)
 		),
 		array(
@@ -258,8 +258,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
-				'realm' => 'wbf6129eb679'
+				'hash' => '$2y$10$4Skc8rJBqiPQfHHaPyH.IuaNPnaDPhmth9HY/qdFxtfJ.xKWk12UO',
+				'realm' => 'wbd27ab1a409'
 			)
 		),
 		array(
@@ -278,8 +278,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
-				'realm' => 'wbf6129eb679'
+				'hash' => '$2y$10$4Skc8rJBqiPQfHHaPyH.IuaNPnaDPhmth9HY/qdFxtfJ.xKWk12UO',
+				'realm' => 'wbd27ab1a409'
 			)
 		),
 		array(
@@ -298,8 +298,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
-				'realm' => 'wbf6129eb679'
+				'hash' => '$2y$10$4Skc8rJBqiPQfHHaPyH.IuaNPnaDPhmth9HY/qdFxtfJ.xKWk12UO',
+				'realm' => 'wbd27ab1a409'
 			)
 		),
 		array(
@@ -326,8 +326,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
-				'realm' => 'wbf6129eb679'
+				'hash' => '$2y$10$4Skc8rJBqiPQfHHaPyH.IuaNPnaDPhmth9HY/qdFxtfJ.xKWk12UO',
+				'realm' => 'wbd27ab1a409'
 			)
 		)
 	);
