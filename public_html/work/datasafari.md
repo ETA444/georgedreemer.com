@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/work/datasafari"
 markdown_url: "https://georgedreemer.com/work/datasafari.md"
 language: "en"
 source: "dev_html/work/datasafari.html"
-source_sha256: "5fde578eccd5ebc604d901cf7fd933735fe860c969a6f3a95fc4277a3663d23f"
+source_sha256: "fd8e3ee6f3216eac9ec4e314d315dd45e4dd6e5a0533a9e19b928f4cbd298298"
 ---
 
 # DataSafari — Open-Source Python Library for Data Science
@@ -101,27 +101,9 @@ Data Safari
 
 - scikit-learn
 
-- scikit-optimize
-
-- category-encoders
-
-- PyTorch
-
-- HuggingFace
-
-- Matplotlib
-
-- seaborn
-
-- Plotly
-
-- statsmodels
-
 ### Dev Toolchain
 
 - pytest
-
-- tox
 
 - Sphinx
 

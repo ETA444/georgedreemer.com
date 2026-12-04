@@ -28,8 +28,8 @@
 
 			<?php if (empty($wbWhitelabel)): ?>	<meta name="generator" content="Site.pro Builder" />
 	<?php else: ?>	<meta name="generator" content="Website Builder" />
-	<?php endif; ?>			<link href="css/common-bundle.css?ts=20261126215929" rel="preload" type="text/css" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
-	<link href="css/a1a21456ab8f0005d0723ee624ec2620-bundle.css?ts=20261126215929" rel="preload" type="text/css" id="wb-page-stylesheet" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
+	<?php endif; ?>			<link href="css/common-bundle.css?ts=4192adf95259329958a63cb30e27f113" rel="preload" type="text/css" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
+	<link href="css/a1a21456ab8f0005d0723ee624ec2620-bundle.css?ts=4192adf95259329958a63cb30e27f113" rel="preload" type="text/css" id="wb-page-stylesheet" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
 	<ga-code/><!-- Global: identity & crawling -->
 <meta name="author" content="George Dreemer">
 <meta name="robots" content="max-image-preview:large, max-snippet:-1">
@@ -71,6 +71,18 @@
 <meta name="description" content="DREEMCORP is George Dreemer's creative studio and venture lab, producing video, content, and creative direction for artists, athletes, and brands.">
 <meta name="keywords" content="dreemcorp, george dreemer dreemcorp, george dreemer creative studio, george dreemer venture lab, george dreemer portfolio, amira tahri, najib amhali, nabil haryouli, immersive studios, berracuts, tajoela, 92minerals, alistair overeem, dutch performante, numidia, coolsouls, anabolic musick, social media agency, video editing portfolio, personal branding, content creation, george dreemer founder">
 <link rel="canonical" href="https://georgedreemer.com/work/dreemcorp">
+<!-- i18n:hreflang:start -->
+<link rel="alternate" hreflang="en" href="https://georgedreemer.com/work/dreemcorp">
+<link rel="alternate" hreflang="nl" href="https://georgedreemer.com/nl/work/dreemcorp">
+<link rel="alternate" hreflang="fr" href="https://georgedreemer.com/fr/work/dreemcorp">
+<link rel="alternate" hreflang="de" href="https://georgedreemer.com/de/work/dreemcorp">
+<link rel="alternate" hreflang="he" href="https://georgedreemer.com/he/work/dreemcorp">
+<link rel="alternate" hreflang="ar" href="https://georgedreemer.com/ar/work/dreemcorp">
+<link rel="alternate" hreflang="bg" href="https://georgedreemer.com/bg/work/dreemcorp">
+<link rel="alternate" hreflang="ru" href="https://georgedreemer.com/ru/work/dreemcorp">
+<link rel="alternate" hreflang="zh-Hans" href="https://georgedreemer.com/zh/work/dreemcorp">
+<link rel="alternate" hreflang="x-default" href="https://georgedreemer.com/work/dreemcorp">
+<!-- i18n:hreflang:end -->
 <link rel="alternate" type="text/markdown" href="https://georgedreemer.com/work/dreemcorp.md">
 <link rel="describedby" href="https://georgedreemer.com/llms.txt">
 
@@ -229,7 +241,7 @@
 <!-- Components -->
 <link rel="stylesheet" href="../css/components/fade-in.css">
 <link rel="stylesheet" href="../css/components/section-label.css">
-<link rel="stylesheet" href="../css/components/site-shell.css?v=6">
+<link rel="stylesheet" href="../css/components/site-shell.css?v=8">
 
 <link rel="stylesheet" href="../css/components/context-block.css">
 <link rel="stylesheet" href="../css/components/sc.css">
@@ -246,7 +258,7 @@
 <script data-custom-script="true" async src="https://www.instagram.com/embed.js"></script>
 
 <!-- Page behavior -->
-<script data-custom-script="true" type="module" src="../js/pages/work/dreemcorp.js?v=10"></script>	
+<script data-custom-script="true" type="module" src="../js/pages/work/dreemcorp.js?v=12"></script>	
 	<!--[if lt IE 9]>
 	<script src="js/html5shiv.min.js"></script>
 	<![endif]-->
@@ -280,7 +292,7 @@
     <h1 class="screenreader-only">
       DREEMCORP — Creative Studio &amp; Venture Lab
     </h1>
-    
+
     <!-- ============================================================
         ELEMENT 1 — CONTEXT BLOCK
     ============================================================ -->
@@ -304,14 +316,14 @@
         </p>
       </div>
     </section>
-    
+
     <!-- ============================================================
         ELEMENT 2 — SNAPSHOT CARD
     ============================================================ -->
     <section aria-label="Intro: Experience Snapshot" class="fade-in">
-    
+
       <h2 class="screenreader-only">Experience Snapshot</h2>
-    
+
       <div class="snapshot-card" data-domain="engineering">
         <div class="snapshot-card__tab">
           <span class="snapshot-card__tab-logo" data-gd-identity-logo="dreemcorp" aria-hidden="true"></span>
@@ -319,7 +331,7 @@
             <span class="snapshot-card__tab-name">DREEMCORP</span>
           </span>
         </div>
-    
+
         <dl class="snapshot-card__meta">
           <div class="snapshot-item snapshot-item--prominent">
             <dt class="snapshot-item__key">Role</dt>
@@ -346,11 +358,11 @@
             </dd>
           </div>
         </dl>
-    
+
         <div class="snapshot-card__divider"></div>
-    
+
         <h3 class="snapshot-card__highlights-label">Highlights</h3>
-    
+
         <ul class="snapshot-card__chips">
           <li class="achievement-chip" data-domain="engineering">
             <span class="achievement-chip__dot"></span>Edited long-form YouTube vlogs, pacing shots and story beats for
@@ -386,17 +398,17 @@
             client YouTube channels
           </li>
         </ul>
-    
+
       </div>
     </section>
-    
+
     <!-- ============================================================
             ELEMENT 3 — IN NUMBERS / STAT COUNTER
     ============================================================ -->
     <section aria-label="Intro: Experience In Numbers" class="stat-counter-section fade-in">
-    
+
       <h2 class="screenreader-only">In Numbers</h2>
-    
+
       <dl class="stat-counter">
         <div class="stat-counter__item" data-target="12" data-suffix="+" data-domain="product">
           <dt class="stat-counter__number" aria-live="polite">12+</dt>
@@ -415,9 +427,9 @@
           <dd class="stat-counter__label">Likes &amp; Comments</dd>
         </div>
       </dl>
-    
+
     </section>
-    
+
     <!-- ============================================================
             ELEMENT 4 — STACK BADGE GRID
     ============================================================ -->
@@ -449,7 +461,7 @@
             </li>
           </ul>
         </div>
-    
+
         <!-- Design & Creative -->
         <div class="stack-group">
           <h3 class="stack-group__label">Design &amp; Creative</h3>
@@ -472,7 +484,7 @@
             </li>
           </ul>
         </div>
-    
+
         <!-- Platforms & Distribution -->
         <div class="stack-group">
           <h3 class="stack-group__label">Platforms &amp; Distribution</h3>
@@ -491,7 +503,7 @@
             </li>
           </ul>
         </div>
-    
+
         <!-- Marketing & Growth -->
         <div class="stack-group">
           <h3 class="stack-group__label">Marketing &amp; Growth</h3>
@@ -522,20 +534,20 @@
             </li>
           </ul>
         </div>
-    
+
       </div>
     </section>
-    
+
     <!-- ============================================================
             ELEMENT 5 — ABILITY CARD GRID
     ============================================================ -->
     <section id="abilities" data-nav="Abilities" aria-label="Abilities" class="fade-in">
-    
+
       <div class="section-label">
         <h2 class="section-label__text">Abilities</h2>
         <span class="section-label__line" aria-hidden="true"></span>
       </div>
-    
+
       <!-- Legend -->
       <p class="screenreader-only">Ability Domains</p>
       <ul class="ability-legend" aria-label="Ability domains">
@@ -552,20 +564,20 @@
           <span class="ability-legend__dot"></span>Data
         </li>
       </ul>
-    
+
       <ul class="ability-grid" id="e5-ability-grid" role="list">
-    
+
         <!-- ENGINEERING -->
         <li class="ability-card fade-in" data-domain="engineering">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="scissors"></i></div>
           <h3 class="ability-card__title">High-Volume Footage Triage</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
           <p class="ability-card__desc">Cut raw multicam footage — often 6+ hours per project — down to a single 15–20
             minute narrative, managing 700+ individual timeline edits along the way.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -575,17 +587,17 @@
             <li class="ability-tag">Timeline Management</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="engineering">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="audio-lines"></i></div>
           <h3 class="ability-card__title">Audio Post-Production</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
           <p class="ability-card__desc">Cleaned dialogue, balanced music beds, and layered SFX across every delivery —
             leveling, noise reduction, and mixing done by ear, not preset.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -595,17 +607,17 @@
             <li class="ability-tag">Sound Design</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="engineering">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="sliders-horizontal"></i></div>
           <h3 class="ability-card__title">Color Correction &amp; Grading</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
           <p class="ability-card__desc">Matched exposure and white balance across mixed-lighting, multicam footage, then
             graded for a consistent visual tone across an entire edit.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -615,17 +627,17 @@
             <li class="ability-tag">Visual Consistency</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="engineering">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="file-cog"></i></div>
           <h3 class="ability-card__title">Codec &amp; Export Pipeline Management</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
           <p class="ability-card__desc">Handled footage across mixed codecs, frame rates, and resolutions, then exported
             per-platform deliverables tuned for bitrate, aspect ratio, and compression artifacts.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -635,17 +647,17 @@
             <li class="ability-tag">Export Pipeline Management</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="engineering">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="wand-2"></i></div>
           <h3 class="ability-card__title">Custom Motion &amp; Transitions</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
           <p class="ability-card__desc">Hand-built transitions, motion graphics, and title cards from scratch instead of
             templated presets — designed frame-by-frame to match each project's tone.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -655,18 +667,18 @@
             <li class="ability-tag">Visual Branding</li>
           </ul>
         </li>
-    
+
         <!-- PRODUCT -->
         <li class="ability-card fade-in" data-domain="product">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="book-open"></i></div>
           <h3 class="ability-card__title">Narrative Structuring from Raw Footage</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
           <p class="ability-card__desc">Built pacing, sequencing, and emotional arc from unscripted raw footage with no
             shot list or story outline provided — the story was found, not handed over.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -676,17 +688,17 @@
             <li class="ability-tag">Creative Direction</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="product">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="layout-template"></i></div>
           <h3 class="ability-card__title">Branding Packages &amp; Visual Identity</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
           <p class="ability-card__desc">Designed full branding packages — thumbnails, caption styling, lower thirds, and
             channel-consistent visual language — beyond the edit itself.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -696,18 +708,18 @@
             <li class="ability-tag">Caption Design</li>
           </ul>
         </li>
-    
+
         <!-- GROWTH -->
         <li class="ability-card fade-in" data-domain="growth">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="smartphone"></i></div>
           <h3 class="ability-card__title">Multi-Platform Content Adaptation</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
           <p class="ability-card__desc">Recut a single footage set into long-form YouTube, vertical Shorts, Reels, and
             TikTok — each edited for that platform's native pacing, not resized from one master cut.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -717,17 +729,17 @@
             <li class="ability-tag">Platform Optimization</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="growth">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="briefcase"></i></div>
           <h3 class="ability-card__title">Creative Delivery at Scale</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
           <p class="ability-card__desc">Delivered 100+ creative assignments across 12+ clients — musicians, athletes,
             and brands — managing client feedback loops and deadlines end to end.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -737,10 +749,10 @@
             <li class="ability-tag">Deadline Management</li>
           </ul>
         </li>
-    
+
       </ul>
     </section>
-    
+
     <!-- ============================================================
             ELEMENT 6 — WORKS CARD GRID
     ============================================================ -->
@@ -749,9 +761,9 @@
         <h2 class="section-label__text">Works</h2>
         <span class="section-label__line" aria-hidden="true"></span>
       </div>
-    
+
       <ul class="evidence-grid">
-    
+
         <!-- Card 1: Long-Form YouTube Editing (YouTube video card) -->
         <li class="evidence-card" data-domain="engineering">
           <div class="evidence-card__video">
@@ -779,7 +791,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 2: Short-Form Reels & TikTok (portrait YouTube/short video card) -->
         <li class="evidence-card" data-domain="engineering">
           <div class="evidence-card__video" data-orientation="portrait">
@@ -805,7 +817,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 3: Personal & Social Media Branding -->
         <li class="evidence-card" data-domain="product">
           <div class="evidence-card__video">
@@ -833,7 +845,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 4: Commercial & Brand Ad Spots (slideshow of IG ad screenshots) -->
         <li class="evidence-card" data-domain="growth">
           <div class="evidence-card__slides">
@@ -870,7 +882,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 5: Music Visualizers (anabolic musick) -->
         <li class="evidence-card" data-domain="engineering">
           <div class="evidence-card__video" data-orientation="landscape">
@@ -894,7 +906,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 6: Full YouTube Channel Build-->
         <li class="evidence-card" data-domain="growth">
           <div class="evidence-card__slides">
@@ -977,10 +989,10 @@
             </ul>
           </div>
         </li>
-    
+
       </ul>
     </section>
-    
+
     <!-- ============================================================
             ELEMENT 8 — INSTAGRAM SCROLLER
     ============================================================ -->
@@ -989,10 +1001,10 @@
         <h2 class="section-label__text">On Instagram</h2>
         <span class="section-label__line" aria-hidden="true"></span>
       </div>
-    
+
       <div class="ig-scroller">
         <ul class="ig-scroller__track" data-ig-track>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/COfy4XHBOa0/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1018,7 +1030,7 @@
             <p class="ig-scroller__caption">Immersive Studios × Ta Joela — celebrity workout class ad, shot by Younes
               Belguebli in The Hague</p>
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/CLw5XlfJbhQ/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1043,7 +1055,7 @@
             </div>
             <p class="ig-scroller__caption">Amira Tahri — Instagram reel edit</p>
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/CPJfbcdh2ad/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1070,7 +1082,7 @@
               Hague
             </p>
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/CPpvicZllW0/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1096,7 +1108,7 @@
             <p class="ig-scroller__caption">FitnessFloors.nl × SinCity Boxing Amsterdam — gym build-out promo, shot by
               Younes Belguebli</p>
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/COpu2ygDhkx/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1122,9 +1134,9 @@
             <p class="ig-scroller__caption">BerraCuts Barbershop, Den Haag — promo ad, visited by rapper Frenna, shot by
               Younes Belguebli</p>
           </li>
-    
+
         </ul>
-    
+
         <div class="ig-scroller__nav">
           <button class="ig-scroller__nav-btn" data-ig-prev aria-label="Scroll to previous post">
             <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -1139,7 +1151,7 @@
         </div>
       </div>
     </section>
-    
+
     <!-- ============================================================
             ELEMENT 9 — CONTENT ARCHIVE
     ============================================================ -->
@@ -1148,7 +1160,7 @@
         <h2 class="section-label__text">Content Archive</h2>
         <span class="section-label__line" aria-hidden="true"></span>
       </div>
-    
+
       <!-- ── Channel: Amira Tahri ────────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -1170,10 +1182,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="VbYZxelf_XA" data-yt-title="Vlog: Amira Tahri collaborates with Dutch Performante" aria-label="Play vlog: Amira Tahri collaborates with Dutch Performante">
@@ -1187,7 +1199,7 @@
               </div>
               <p class="yt-scroller__caption">Vlog with Dutch Performante</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="6HkURhlXpQc" data-yt-title="Short: promo for Amira Tahri x Dutch Performante vlog" aria-label="Play short: promo for Dutch Performante vlog">
@@ -1201,7 +1213,7 @@
               </div>
               <p class="yt-scroller__caption">Sparring with Dutch Performante</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="mVRCOktSokY" data-yt-title="Short: Amira Tahri sparring with Dutch Performante" aria-label="Play short: Amira Tahri spars with Dutch Performante on the beach">
@@ -1215,7 +1227,7 @@
               </div>
               <p class="yt-scroller__caption">Amira shadow boxing</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="dIOPWXdkieI" data-yt-title="Short: Amira Tahri skit with Dutch Performante" aria-label="Play short: Amira Tahri skit with Dutch Performante">
@@ -1229,7 +1241,7 @@
               </div>
               <p class="yt-scroller__caption">Skit with Dutch Performante</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="9KyOwCLUeoM" data-yt-title="Vlog: Amira Tahri collaborates with Numidia" aria-label="Play vlog: Amira Tahri collaborates with Numidia">
@@ -1243,7 +1255,7 @@
               </div>
               <p class="yt-scroller__caption">Vlog with Numidia</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="E7td0FRqj2Q" data-yt-title="Vlog edited for Amira Tahri's collaboration with Najib Amhali — filmed by Younes Belguebli at Immersive Studios in The Hague, Netherlands" aria-label="Play vlog: Amira Tahri collaborates with Najib Amhali">
@@ -1257,7 +1269,7 @@
               </div>
               <p class="yt-scroller__caption">Vlog with Najib Amhali</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="_B-E_FRqaU0" data-yt-title="Short: Amira Tahri boxing" aria-label="Play short: Amira Tahri boxing">
@@ -1271,7 +1283,7 @@
               </div>
               <p class="yt-scroller__caption">Boxing short</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="gB9fIiprCKM" data-yt-title="Short: Amira Tahri HIIT on the beach" aria-label="Play short: Amira Tahri HIIT on the beach in The Hague">
@@ -1285,7 +1297,7 @@
               </div>
               <p class="yt-scroller__caption">HIIT on the beach</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="GBXdeckga3Y" data-yt-title="Amira Tahri channel Intro/Outro" aria-label="Play video: Amira Tahri channel intro and outro">
@@ -1299,11 +1311,11 @@
               </div>
               <p class="yt-scroller__caption">Channel intro/outro</p>
             </li>
-    
+
           </ul>
         </div>
       </div>
-    
+
       <!-- ── Channel: CoolSouls ───────────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -1325,10 +1337,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="olmoByPT39w" data-yt-title="Short: CoolSouls behind the scenes 1" aria-label="Play short: CoolSouls behind the scenes, part one">
@@ -1342,7 +1354,7 @@
               </div>
               <p class="yt-scroller__caption">Photoshoot BTS I</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="A9TuOx51EK8" data-yt-title="Short: CoolSouls behind the scenes 2" aria-label="Play short: CoolSouls behind the scenes, part two">
@@ -1356,7 +1368,7 @@
               </div>
               <p class="yt-scroller__caption">Photoshoot BTS II</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="A5b2Tu-CbDU" data-yt-title="Short: CoolSouls behind the scenes 3" aria-label="Play short: CoolSouls behind the scenes, part three">
@@ -1370,7 +1382,7 @@
               </div>
               <p class="yt-scroller__caption">Photoshoot BTS III</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="rB6t9efuKr8" data-yt-title="Short: CoolSouls behind the scenes 4" aria-label="Play short: CoolSouls behind the scenes, part four">
@@ -1384,7 +1396,7 @@
               </div>
               <p class="yt-scroller__caption">Photoshoot BTS IV</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="U856jwnmAOo" data-yt-title="Short: CoolSouls behind the scenes 5" aria-label="Play short: CoolSouls behind the scenes, part five">
@@ -1398,7 +1410,7 @@
               </div>
               <p class="yt-scroller__caption">Photoshoot BTS V</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="DQESdVCpVnA" data-yt-title="Short: CoolSouls behind the scenes 6" aria-label="Play short: CoolSouls behind the scenes, part six">
@@ -1412,11 +1424,11 @@
               </div>
               <p class="yt-scroller__caption">Photoshoot BTS VI</p>
             </li>
-    
+
           </ul>
         </div>
       </div>
-    
+
       <!-- ── Channel: anabolic musick ─────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -1438,10 +1450,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="yQDT8a8HjZ0" data-yt-title="anabolic musick: Zyzz trance mix" aria-label="Play mix: Zyzz trance mix">
@@ -1455,7 +1467,7 @@
               </div>
               <p class="yt-scroller__caption">Zyzz Tribute Mix (feat. Tevvez &amp; Chestbrah)</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="LTU_wIIHy-8" data-yt-title="anabolic musick: oaf1 mix" aria-label="Play mix: oaf1 mix">
@@ -1469,7 +1481,7 @@
               </div>
               <p class="yt-scroller__caption">oaf1 Discography Mix</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="QML-X13cgh0" data-yt-title="anabolic musick: ThePrimeagen drum and bass mix" aria-label="Play mix: ThePrimeagen drum and bass mix">
@@ -1483,7 +1495,7 @@
               </div>
               <p class="yt-scroller__caption">ThePrimeagen Coding Mix (Drum and Bass)</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="o5bzZIuGoqk" data-yt-title="anabolic musick: 2hollis mix" aria-label="Play mix: 2hollis mix">
@@ -1497,7 +1509,7 @@
               </div>
               <p class="yt-scroller__caption">2hollis Deleted Discography Mix</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="yParcfawsEw" data-yt-title="anabolic musick: Tren Twins heavy metal mix" aria-label="Play mix: Tren Twins heavy metal mix">
@@ -1511,7 +1523,7 @@
               </div>
               <p class="yt-scroller__caption">Tren Twins Tribute Mix (Heavy Metal)</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="YwlVN5BpU2I" data-yt-title="anabolic musick: Donald Trump dubstep mix" aria-label="Play mix: Donald Trump dubstep mix">
@@ -1525,7 +1537,7 @@
               </div>
               <p class="yt-scroller__caption">Donald Trump Meme Mix (Dubstep)</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="umXcc1_57vc" data-yt-title="anabolic musick: Steve Jobs coding mix" aria-label="Play mix: Steve Jobs coding mix">
@@ -1539,7 +1551,7 @@
               </div>
               <p class="yt-scroller__caption">Steve Jobs Tribute (Coding Mix)</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="61ERSDD8QVk" data-yt-title="anabolic musick: Terry Davis psytrance mix" aria-label="Play mix: Terry Davis psytrance mix">
@@ -1553,7 +1565,7 @@
               </div>
               <p class="yt-scroller__caption">Terry Davis Tribute (Psytrance Mix)</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="cA9kj1LJM-0" data-yt-title="anabolic musick: STORROR parkour drum and bass mix" aria-label="Play mix: STORROR parkour drum and bass mix">
@@ -1567,7 +1579,7 @@
               </div>
               <p class="yt-scroller__caption">STORROR Tribute (Drum &amp; Bass Mix)</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="bPcj8SLzxV0" data-yt-title="anabolic musick: Elon Musk Mars gym mix" aria-label="Play mix: Elon Musk Mars gym mix">
@@ -1581,7 +1593,7 @@
               </div>
               <p class="yt-scroller__caption">Elon Musk Tribute (Downtempo Mix)</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="GzdN91wSiUY" data-yt-title="anabolic musick: Anabolic Aliens Club dubstep mix" aria-label="Play mix: Anabolic Aliens Club dubstep mix">
@@ -1598,7 +1610,7 @@
           </ul>
         </div>
       </div>
-    
+
       <!-- ── Channel: Nabil Haryouli ──────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -1620,10 +1632,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="toM1KkRnVyI" data-yt-title="Short: Nabil Haryouli gym workout" aria-label="Play short: Nabil Haryouli gym workout">
@@ -1637,7 +1649,7 @@
               </div>
               <p class="yt-scroller__caption">Gym workout</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="uP59xbGe4Pw" data-yt-title="Short: Nabil Haryouli outdoor workout" aria-label="Play short: Nabil Haryouli outdoor workout">
@@ -1651,7 +1663,7 @@
               </div>
               <p class="yt-scroller__caption">Outdoor workout</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="eayZttGY4E0" data-yt-title="Short: Nabil Haryouli outdoor workout 2" aria-label="Play short: Nabil Haryouli outdoor workout, part two">
@@ -1665,11 +1677,11 @@
               </div>
               <p class="yt-scroller__caption">Outdoor workout II</p>
             </li>
-    
+
           </ul>
         </div>
       </div>
-    
+
       <!-- ── Channel: Various YouTube Channels ──────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -1691,10 +1703,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="dpjCwqt94uY" data-yt-title="Channel outro edited for CryptoPandemic" aria-label="Play video: channel outro edited for CryptoPandemic">
@@ -1708,7 +1720,7 @@
               </div>
               <p class="yt-scroller__caption">CryptoPandemic outro</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="N72-RHIsmCU" data-yt-title="Channel outro edited for the Chyna Plug" aria-label="Play video: channel outro edited for the Chyna Plug">
@@ -1722,7 +1734,7 @@
               </div>
               <p class="yt-scroller__caption">The Chyna Plug outro</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="qs-e5H2tjwA" data-yt-title="Channel outro edited for China Dash Authority" aria-label="Play video: channel outro edited for China Dash Authority">
@@ -1736,7 +1748,7 @@
               </div>
               <p class="yt-scroller__caption">China Dash Authority outro</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="CgeiICEtx8c" data-yt-title="Channel outro edited for Spooli Snail" aria-label="Play video: channel outro edited for Spooli Snail">
@@ -1750,7 +1762,7 @@
               </div>
               <p class="yt-scroller__caption">Spooli Snail outro</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="fJHEl5cQRyw" data-yt-title="Channel outro edited for Internet Scrapyard" aria-label="Play video: channel outro edited for Internet Scrapyard">
@@ -1764,11 +1776,11 @@
               </div>
               <p class="yt-scroller__caption">Internet Scrapyard outro</p>
             </li>
-    
+
           </ul>
         </div>
       </div>
-    
+
       <!-- ── Channel: Immersive Studios ──────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -1790,10 +1802,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item" data-orientation="square">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="AZBxop0x4FE" data-yt-title="Commercial for Immersive Studios' Booty Class" aria-label="Play video: commercial for Immersive Studios' Booty Class">
@@ -1807,7 +1819,7 @@
               </div>
               <p class="yt-scroller__caption">Booty Class Commercial</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="square">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="-_EuJxBtrtk" data-yt-title="Song promo for TaJoel — DRILLUH, filmed at Immersive Studios" aria-label="Play video: song promo for Dutch rapper TaJoel, DRILLUH, filmed at Immersive Studios">
@@ -1821,11 +1833,11 @@
               </div>
               <p class="yt-scroller__caption">TaJoela — DRILLUH Song Promo</p>
             </li>
-    
+
           </ul>
         </div>
       </div>
-    
+
       <!-- ── Channel: 92Minerals ──────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -1847,10 +1859,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item" data-orientation="square">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="w7ov-Z2OCRU" data-yt-title="92Minerals Ramadan commercial" aria-label="Play video: 92Minerals Ramadan commercial">
@@ -1864,7 +1876,7 @@
               </div>
               <p class="yt-scroller__caption">Ramadan Commercial</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="square">
               <div class="yt-scroller__embed">
                 <a class="yt-scroller__thumb-btn yt-scroller__thumb-btn--locked" href="mailto:penpal@dreemcorp.com?subject=Private%20request%3A%2092Minerals%20x%20Alistair%20Overeem%20commercial" aria-label="Request private access: 92Minerals commercial featuring Alistair Overeem">
@@ -1880,11 +1892,11 @@
               <p class="yt-scroller__caption yt-scroller__caption--locked">Commercial with Alistair Overeem (private)
               </p>
             </li>
-    
+
           </ul>
         </div>
       </div>
-    
+
       <!-- ── Channel: Sully Bull ──────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -1906,10 +1918,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <a class="yt-scroller__thumb-btn yt-scroller__thumb-btn--locked" href="mailto:penpal@dreemcorp.com?subject=Private%20request%3A%20Sully%20Bull%20vlog%201" aria-label="Request private access: day in the life of Sully Bull, pro MMA fighter">
@@ -1924,7 +1936,7 @@
               </div>
               <p class="yt-scroller__caption yt-scroller__caption--locked">Day in the life I (private)</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <a class="yt-scroller__thumb-btn yt-scroller__thumb-btn--locked" href="mailto:penpal@dreemcorp.com?subject=Private%20request%3A%20Sully%20Bull%20vlog%202" aria-label="Request private access: day in the life of Sully Bull, pro MMA fighter, part two">
@@ -1939,11 +1951,11 @@
               </div>
               <p class="yt-scroller__caption yt-scroller__caption--locked">Day in the life II (private)</p>
             </li>
-    
+
           </ul>
         </div>
       </div>
-    
+
       <!-- ── Channel: Various Company Clients ──────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -1966,10 +1978,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item" data-orientation="square">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="ulO26FwMECg" data-yt-title="Fitness Floor NL builds SinCity Boxing Amsterdam" aria-label="Play video: Fitness Floor NL builds SinCity Boxing Amsterdam commercial">
@@ -1983,7 +1995,7 @@
               </div>
               <p class="yt-scroller__caption">Fitness Floor NL × SinCity Boxing</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="square">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="dhKtYCcr9TA" data-yt-title="Commercial for Berra Cuts Barbershop featuring Frenna" aria-label="Play video: commercial for Berra Cuts Barbershop in The Hague, featuring Frenna">
@@ -1997,11 +2009,11 @@
               </div>
               <p class="yt-scroller__caption">Berra Cuts ft. Frenna</p>
             </li>
-    
+
           </ul>
         </div>
       </div>
-    
+
       <!-- ── Channel: China Dash Authority ──────────────────────────────── -->
       <div class="content-archive__channel">
         <div class="content-archive__channel-label">
@@ -2023,10 +2035,10 @@
             </button>
           </div>
         </div>
-    
+
         <div class="yt-scroller">
           <ul class="yt-scroller__track" data-yt-track>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="ATv2jctxLcs" data-yt-title="Child on a Scooter Falls Under Oncoming Car" aria-label="Play video: Child on a Scooter Falls Under Oncoming Car">
@@ -2040,7 +2052,7 @@
               </div>
               <p class="yt-scroller__caption">Scooter fall, oncoming car</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="UTeAxXBMQ8o" data-yt-title="BMW effortlessly withstands impact and flips car on the highway" aria-label="Play video: BMW withstands impact and flips car on the highway">
@@ -2054,7 +2066,7 @@
               </div>
               <p class="yt-scroller__caption">BMW flips highway crash</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="DCyKmvOaOa8" data-yt-title="Big truck runs over a scooter rider in front of a cop" aria-label="Play video: big truck runs over a scooter rider in front of a cop">
@@ -2068,7 +2080,7 @@
               </div>
               <p class="yt-scroller__caption">Truck vs. scooter, cop nearby</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="IubslcZ_DvM" data-yt-title="Car goes straight through residential pedestrian walkway" aria-label="Play video: car goes straight through residential pedestrian walkway">
@@ -2082,7 +2094,7 @@
               </div>
               <p class="yt-scroller__caption">Car through pedestrian walkway</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="uuVk2EBOQrQ" data-yt-title="Unseen Footage From Flood in Zhengzhou China" aria-label="Play short: unseen footage from the flood in Zhengzhou, China">
@@ -2096,7 +2108,7 @@
               </div>
               <p class="yt-scroller__caption">Zhengzhou flood I</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="mohDKDOgIeU" data-yt-title="His daughter fell from the back of his scooter at an intersection, see how he reacted..." aria-label="Play video: his daughter fell from the back of his scooter at an intersection">
@@ -2110,7 +2122,7 @@
               </div>
               <p class="yt-scroller__caption">Daughter falls, scooter intersection</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="Oap_ULZ47tg" data-yt-title="How to create a deadly accident on a mostly empty intersection..." aria-label="Play video: how to create a deadly accident on a mostly empty intersection">
@@ -2124,7 +2136,7 @@
               </div>
               <p class="yt-scroller__caption">Deadly empty-intersection accident</p>
             </li>
-    
+
             <li class="yt-scroller__item" data-orientation="portrait">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="8Zd8HxY5gW0" data-yt-title="Footage From Inside The Metro During Zhengzhou Flood" aria-label="Play short: footage from inside the metro during the Zhengzhou flood">
@@ -2138,7 +2150,7 @@
               </div>
               <p class="yt-scroller__caption">Zhengzhou flood II</p>
             </li>
-    
+
             <li class="yt-scroller__item">
               <div class="yt-scroller__embed">
                 <button class="yt-scroller__thumb-btn" data-yt-thumb data-yt-id="ILOVS6ZahI0" data-yt-title="Clueless Driver Hits Cyclists In a Bike Race" aria-label="Play video: clueless driver hits cyclists in a bike race">
@@ -2152,12 +2164,12 @@
               </div>
               <p class="yt-scroller__caption">Driver hits bike race</p>
             </li>
-    
+
           </ul>
         </div>
       </div>
-    
-    
+
+
     </section>
 
 </main><div id="wb_root" class="root wb-layout-vertical"><div class="wb_sbg"></div><div id="wb_header_a1a21456ab8f0005d0723ee624ec2620" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-vertical"></div></div><div id="wb_main_a1a21456ab8f0005d0723ee624ec2620" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-vertical"></div></div><div id="wb_footer_a1a21456ab8f0005d0723ee624ec2620" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-vertical"><div id="wb_footer_c" class="wb_element" data-plugin="WB_Footer" style="text-align: center; width: 100%;"><div class="wb_footer"></div><script>window._spDefer.add(function() {
@@ -2171,7 +2183,7 @@
 				}
 			});
 			});</script></div></div></div></div><script src="js/jquery-3.5.1.min.js" type="text/javascript"></script>
-	<script src="js/common-bundle.js?ts=20261126215929" type="text/javascript" defer></script>{{hr_out}}<script>
+	<script src="js/common-bundle.js?ts=4192adf95259329958a63cb30e27f113" type="text/javascript" defer></script>{{hr_out}}<script>
     document.addEventListener('DOMContentLoaded', function () {
         window._spDefer.done();
     });

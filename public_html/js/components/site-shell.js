@@ -3,6 +3,9 @@
 
     const ownScript = document.currentScript;
 
+    /* UI text in the page language (js/components/i18n.js); English fallback. */
+    const T = (text, vars) => (window.GDI18N ? window.GDI18N.t(text, vars) : text);
+
     /* Local previews resolve data-gd-local from the dev root */
     const localRoot = (() => {
         const match = location.href.match(
@@ -95,6 +98,43 @@
                 <ol data-gd-breadcrumb></ol>
             </nav>
         </header>
+    `;
+
+    /* "Ein od milvado": shown only in the Hebrew (/he/) footer. */
+    const HEBREW_DECLARATION = `
+                <p class="gd-declaration" lang="he" dir="rtl" translate="no">
+                    <span class="gd-sr-only">אֵין עוֹד מִלְבַדּוֹ</span>
+
+                    <svg
+                        class="gd-declaration__curve"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 360 110"
+                        width="360"
+                        height="110"
+                        aria-hidden="true"
+                        focusable="false"
+                    >
+                        <defs>
+                            <path
+                                id="gd-declaration-arc"
+                                d="M 18 82 Q 180 12 342 82"
+                            />
+                        </defs>
+
+                        <text
+                            fill="currentColor"
+                            font-size="33.3"
+                            text-anchor="middle"
+                            direction="rtl"
+                            unicode-bidi="embed"
+                        >
+                            <textPath
+                                href="#gd-declaration-arc"
+                                startOffset="50%"
+                            >אֵין עוֹד מִלְבַדּוֹ</textPath>
+                        </text>
+                    </svg>
+                </p>
     `;
 
     const SHELL_AFTER = `
@@ -388,6 +428,11 @@
         main.insertAdjacentHTML("beforebegin", SHELL_BEFORE);
         main.insertAdjacentHTML("afterend", SHELL_AFTER);
 
+        if (document.documentElement.lang.slice(0, 2) === "he") {
+            document.querySelector(".gd-footer__closing")
+                ?.insertAdjacentHTML("afterbegin", HEBREW_DECLARATION);
+        }
+
         const header = document.getElementById("gd-header");
         if (header && !header.dataset.gdCurrent) {
             header.dataset.gdCurrent = currentFromPage(main);
@@ -396,6 +441,7 @@
 
     function init() {
         mountShell();
+        document.querySelectorAll(".gd-shell").forEach((node) => window.GDI18N?.localize(node));
         const root = document.documentElement;
         const header = document.getElementById("gd-header");
         const footer = document.getElementById("gd-directory");
@@ -603,6 +649,11 @@
                     : liveURL.href;
             }
 
+            /* Translated pages link to their own language when it exists. */
+            if (window.GDI18N && window.GDI18N.lang !== "en") {
+                href = window.GDI18N.localizeRoute(anchor.getAttribute("href"), isLocal, localRoot);
+            }
+
             anchor.href = href;
             const identityID = anchor.dataset.gdIdentity || anchor.dataset.gdRoute;
             const identity = identities[identityID] || null;
@@ -708,12 +759,12 @@
         /* Breadcrumbs: Home is a link; Work/Education open their nav sheet. */
         if (current && currentID !== "home") {
         const list = $("[data-gd-breadcrumb]");
-        const items = [{ label: "Home", href: routes.get("home")?.href || "/" }];
+        const items = [{ label: T("Home"), href: routes.get("home")?.href || "/" }];
 
         if (current.group === "work") {
-            items.push({ label: "Work", open: "work" });
+            items.push({ label: T("Work"), open: "work" });
         } else if (current.group === "education") {
-            items.push({ label: "Education", open: "education" });
+            items.push({ label: T("Education"), open: "education" });
         }
 
         items.push({ label: current.label });
@@ -997,7 +1048,7 @@
             name.className = "gd-related__name";
             name.textContent = route.label;
             detail.className = "gd-related__description";
-            detail.textContent = description || route.description;
+            detail.textContent = (description ? T(description) : "") || route.description;
             arrow.className = "gd-related__arrow";
             arrow.textContent = "↗";
             arrow.setAttribute("aria-hidden", "true");
@@ -1097,7 +1148,7 @@
         function renderDirectory(kind) {
             const grid = document.createElement("nav");
             grid.className = "gd-menu-grid";
-            grid.setAttribute("aria-label", kind === "site" ? "Site index" : `${kind} links`);
+            grid.setAttribute("aria-label", kind === "site" ? T("Site index") : T(`${kind} links`));
 
             const groups = $$(".gd-directory-group", footer).filter((group) =>
                 kind === "site" || group.dataset.gdGroup === kind
@@ -1105,59 +1156,12 @@
 
             groups.forEach((group) => grid.append(cloneGroup(group)));
 
-            if (kind === "site") {
-                const search = document.createElement("div");
-                search.className = "gd-search";
-
-                const label = document.createElement("label");
-                label.htmlFor = "gd-site-search";
-                label.textContent = "Find a destination";
-
-                const input = document.createElement("input");
-                input.type = "search";
-                input.id = "gd-site-search";
-                input.placeholder = "Work, degrees, creative interests…";
-                input.autocomplete = "off";
-                input.setAttribute("aria-controls", "gd-site-results");
-
-                const empty = document.createElement("p");
-                empty.className = "gd-notice";
-                empty.textContent = "No matching destinations. Try another word.";
-                empty.hidden = true;
-                empty.setAttribute("role", "status");
-
-                grid.id = "gd-site-results";
-
-                input.addEventListener("input", () => {
-                    const query = input.value.trim().toLocaleLowerCase();
-                    let visible = 0;
-
-                    $$(".gd-menu-group", grid).forEach((group) => {
-                        const groupLabel = group.dataset.gdGroupLabel.toLocaleLowerCase();
-
-                        $$("li", group).forEach((li) => {
-                            li.hidden = Boolean(query) &&
-                                !`${groupLabel} ${li.textContent}`.toLocaleLowerCase().includes(query);
-                        });
-
-                        const matches = $$("li", group).filter((li) => !li.hidden).length;
-                        group.hidden = matches === 0;
-                        visible += matches;
-                    });
-
-                    empty.hidden = visible > 0;
-                });
-
-                search.append(label, input);
-                content.append(search, grid, empty);
-            } else {
-                content.append(grid);
-            }
+            content.append(grid);
         }
 
         function renderPageList() {
             const nav = document.createElement("nav");
-            nav.setAttribute("aria-label", "On this page");
+            nav.setAttribute("aria-label", T("On this page"));
             const list = document.createElement("ol");
             list.className = "gd-page-list";
 
@@ -1205,7 +1209,7 @@
                 image.innerHTML = icon(symbol);
 
                 const text = document.createElement("span");
-                text.textContent = label;
+                text.textContent = T(label);
 
                 button.append(image, text);
                 navigation.append(button);
@@ -1221,7 +1225,7 @@
             const copy = document.createElement("button");
             copy.type = "button";
             copy.dataset.gdCopySection = "";
-            copy.textContent = "Copy link to current section";
+            copy.textContent = T("Copy link to current section");
 
             actions.append(copy);
             content.append(actions);
@@ -1235,11 +1239,11 @@
             manualCopy.hidden = true;
 
             const labels = {
-                site: ["Explore the site", "Work, education, interests, and elsewhere."],
-                work: ["Work", "Explore the individual case studies."],
-                education: ["Education", "Degrees and the wider academic background."],
-                page: ["On this page", current?.label || $("h1", main)?.textContent.trim() || "Page sections"],
-                contact: ["Get in touch", "Choose the route that works for you."]
+                site: [T("Explore the site"), T("Work, education, interests, and elsewhere.")],
+                work: [T("Work"), T("Explore the individual case studies.")],
+                education: [T("Education"), T("Degrees and the wider academic background.")],
+                page: [T("On this page"), current?.label || $("h1", main)?.textContent.trim() || T("Page sections")],
+                contact: [T("Get in touch"), T("Choose the route that works for you.")]
             };
 
             const [heading, description] = labels[kind] || labels.site;
@@ -1258,7 +1262,7 @@
                 const button = document.createElement("button");
                 button.type = "button";
                 button.dataset.gdCopyEmail = "";
-                button.textContent = "Copy email address";
+                button.textContent = T("Copy email address");
                 actions.append(button);
                 content.append(actions);
             }
@@ -1501,7 +1505,7 @@
             $$("[data-gd-page-control]").forEach((button) => {
                 button.setAttribute(
                     "aria-label",
-                    `Sections — ${label}, ${activeSection + 1} of ${sections.length}`
+                    T("Sections — {label}, {n} of {total}", { label, n: activeSection + 1, total: sections.length })
                 );
             });
 
@@ -1669,7 +1673,7 @@
                 notice.textContent = success;
                 announcer.textContent = success;
             } catch {
-                notice.textContent = "Automatic copying is unavailable here. Select and copy the value below.";
+                notice.textContent = T("Automatic copying is unavailable here. Select and copy the value below.");
                 manualCopy.hidden = false;
                 manualInput.value = value;
                 manualInput.focus();
@@ -1726,12 +1730,12 @@
                 if (!section) return;
                 const url = new URL(location.href);
                 url.hash = section.id;
-                void copyValue(url.href, "Section link copied.");
+                void copyValue(url.href, T("Section link copied."));
                 return;
             }
 
             if (event.target.closest("[data-gd-copy-email]") && hasEmail) {
-                void copyValue(email, "Email address copied.");
+                void copyValue(email, T("Email address copied."));
                 return;
             }
 
@@ -1925,7 +1929,10 @@
                     showSheet(kind, document.activeElement);
                 }
             },
-            close: () => requestClose()
+            close: () => requestClose(),
+            /* Read by js/components/corner-tools.js for language links. */
+            isLocal,
+            localRoot
         });
     }
 

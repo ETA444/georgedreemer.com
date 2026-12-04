@@ -1,6 +1,11 @@
 // Scripts used in Credential Cards
 // ── Item Counter ────────────────
 // This script serves as an item counter in the education hub / education.html in order to force "Show More" button after 3 items are present in a .stack-group--credentials section
+// Page-language text (js/components/i18n.js); English fallback fills {n}.
+const T = (text, vars = {}) => (window.GDI18N
+    ? window.GDI18N.t(text, vars)
+    : text.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m)));
+
 document.addEventListener('DOMContentLoaded', function () {
     const groups = document.querySelectorAll('.stack-group--credentials');
 
@@ -52,8 +57,8 @@ document.addEventListener('DOMContentLoaded', function () {
             group.classList.toggle('is-expanded', expanded);
             button.setAttribute('aria-expanded', String(expanded));
             button.innerHTML = expanded
-                ? '<span class="stack-group__toggle-label">Show fewer</span><span class="stack-group__toggle-icon" aria-hidden="true"></span>'
-                : `<span class="stack-group__toggle-label">Show ${hiddenCount} more</span><span class="stack-group__toggle-icon" aria-hidden="true"></span>`;
+                ? `<span class="stack-group__toggle-label">${T('Show fewer')}</span><span class="stack-group__toggle-icon" aria-hidden="true"></span>`
+                : `<span class="stack-group__toggle-label">${T('Show {n} more', { n: hiddenCount })}</span><span class="stack-group__toggle-icon" aria-hidden="true"></span>`;
         };
 
         button.addEventListener('click', function () {

@@ -28,8 +28,8 @@
 
 			<?php if (empty($wbWhitelabel)): ?>	<meta name="generator" content="Site.pro Builder" />
 	<?php else: ?>	<meta name="generator" content="Website Builder" />
-	<?php endif; ?>			<link href="css/common-bundle.css?ts=20261126215929" rel="preload" type="text/css" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
-	<link href="css/a1a2145aeb00002c5a649aa5de5e0788-bundle.css?ts=20261126215929" rel="preload" type="text/css" id="wb-page-stylesheet" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
+	<?php endif; ?>			<link href="css/common-bundle.css?ts=4192adf95259329958a63cb30e27f113" rel="preload" type="text/css" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
+	<link href="css/a1a2145aeb00002c5a649aa5de5e0788-bundle.css?ts=4192adf95259329958a63cb30e27f113" rel="preload" type="text/css" id="wb-page-stylesheet" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
 	<ga-code/><!-- Global: identity & crawling -->
 <meta name="author" content="George Dreemer">
 <meta name="robots" content="max-image-preview:large, max-snippet:-1">
@@ -71,6 +71,18 @@
 <meta name="description" content="CryptoPandemic engineers contagious Web3 experiences — from brand identity to on-chain strategy. We don't help projects grow. We make them spread.">
 <meta name="keywords" content="cryptopandemic, george dreemer cryptopandemic, web3 marketing, solana marketing, crypto marketing agency, blockchain analytics, web3 design, on-chain strategy, solana growth, brand identity web3, crypto brand strategy, holder profiling, cryptoons, crypto cartoon series, bullish solana, ai content pipeline, meme coin marketing, crypto twitter growth, founder creative director">
 <link rel="canonical" href="https://georgedreemer.com/work/cryptopandemic">
+<!-- i18n:hreflang:start -->
+<link rel="alternate" hreflang="en" href="https://georgedreemer.com/work/cryptopandemic">
+<link rel="alternate" hreflang="nl" href="https://georgedreemer.com/nl/work/cryptopandemic">
+<link rel="alternate" hreflang="fr" href="https://georgedreemer.com/fr/work/cryptopandemic">
+<link rel="alternate" hreflang="de" href="https://georgedreemer.com/de/work/cryptopandemic">
+<link rel="alternate" hreflang="he" href="https://georgedreemer.com/he/work/cryptopandemic">
+<link rel="alternate" hreflang="ar" href="https://georgedreemer.com/ar/work/cryptopandemic">
+<link rel="alternate" hreflang="bg" href="https://georgedreemer.com/bg/work/cryptopandemic">
+<link rel="alternate" hreflang="ru" href="https://georgedreemer.com/ru/work/cryptopandemic">
+<link rel="alternate" hreflang="zh-Hans" href="https://georgedreemer.com/zh/work/cryptopandemic">
+<link rel="alternate" hreflang="x-default" href="https://georgedreemer.com/work/cryptopandemic">
+<!-- i18n:hreflang:end -->
 <link rel="alternate" type="text/markdown" href="https://georgedreemer.com/work/cryptopandemic.md">
 <link rel="describedby" href="https://georgedreemer.com/llms.txt">
 
@@ -249,7 +261,7 @@
 <!-- Components -->
 <link rel="stylesheet" href="../css/components/fade-in.css">
 <link rel="stylesheet" href="../css/components/section-label.css">
-<link rel="stylesheet" href="../css/components/site-shell.css?v=6">
+<link rel="stylesheet" href="../css/components/site-shell.css?v=8">
 
 <link rel="stylesheet" href="../css/components/context-block.css">
 <link rel="stylesheet" href="../css/components/sc.css">
@@ -263,7 +275,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
 <!-- Page behavior -->
-<script data-custom-script="true" type="module" src="../js/pages/work/cryptopandemic.js?v=10"></script>	
+<script data-custom-script="true" type="module" src="../js/pages/work/cryptopandemic.js?v=12"></script>	
 	<!--[if lt IE 9]>
 	<script src="js/html5shiv.min.js"></script>
 	<![endif]-->
@@ -1147,7 +1159,7 @@
 				}
 			});
 			});</script></div></div></div></div><script src="js/jquery-3.5.1.min.js" type="text/javascript"></script>
-	<script src="js/common-bundle.js?ts=20261126215929" type="text/javascript" defer></script>{{hr_out}}<script>
+	<script src="js/common-bundle.js?ts=4192adf95259329958a63cb30e27f113" type="text/javascript" defer></script>{{hr_out}}<script>
     document.addEventListener('DOMContentLoaded', function () {
         window._spDefer.done();
     });

@@ -1,3 +1,8 @@
+/* Screen-reader messages go through the site translations when available. */
+const thesisT = (text, vars = {}) => (window.GDI18N
+    ? window.GDI18N.t(text, vars)
+    : text.replace(/\{(\w+)\}/g, (m, name) => (name in vars ? String(vars[name]) : m)));
+
 // ── MSc thesis: illustrative context explorer ─────────────────
 // This script is used in the MSc thesis to allow the user to explore the context of the research by selecting different values for the attributes of the context. The selected values are then displayed in a summary below the form.
 (function () {
@@ -53,7 +58,7 @@
 
                     if (isReset) {
                         status.textContent =
-                            'Illustrative context reset to its starting values.';
+                            thesisT('Illustrative context reset to its starting values.');
                         return;
                     }
 
@@ -66,11 +71,13 @@
 
                         const option = changedSelect.selectedOptions[0];
 
-                        status.textContent =
-                            (label ? label.textContent.trim() : 'Attribute') +
-                            ' updated to ' +
-                            (option ? option.textContent.trim() : '') +
-                            '. Context summary updated.';
+                        status.textContent = thesisT(
+                            '{label} updated to {option}. Context summary updated.',
+                            {
+                                label: label ? label.textContent.trim() : thesisT('Attribute'),
+                                option: option ? option.textContent.trim() : ''
+                            }
+                        );
                     }
                 }
 
@@ -134,7 +141,9 @@
                     return panel.dataset.groupPanel === value;
                 });
                 const heading = active && active.querySelector('h5');
-                status.textContent = heading ? 'Showing ' + heading.textContent.trim() + '.' : '';
+                status.textContent = heading
+                    ? thesisT('Showing {heading}.', { heading: heading.textContent.trim() })
+                    : '';
             }
 
             picker.addEventListener('change', function (event) {
@@ -185,8 +194,9 @@
             if (!media) return;
             const msg = document.createElement('p');
             msg.className = 'thesis-expose__figure-error';
-            msg.textContent =
-                'This figure could not be loaded. Use the link below to open it directly.';
+            msg.textContent = thesisT(
+                'This figure could not be loaded. Use the link below to open it directly.'
+            );
             media.replaceChildren(msg);
         }, { once: true });
     });

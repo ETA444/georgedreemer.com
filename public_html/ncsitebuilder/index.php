@@ -170,8 +170,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$0iB8lSZnl9c6C9Bs1NQ4LeCuBQKaAmFehlrckOpgQSrZMHvHbxGDi',
-				'realm' => 'wbaee692ec34'
+				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
+				'realm' => 'wbf6129eb679'
 			)
 		),
 		array(
@@ -190,8 +190,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$0iB8lSZnl9c6C9Bs1NQ4LeCuBQKaAmFehlrckOpgQSrZMHvHbxGDi',
-				'realm' => 'wbaee692ec34'
+				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
+				'realm' => 'wbf6129eb679'
 			)
 		),
 		array(
@@ -210,8 +210,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$0iB8lSZnl9c6C9Bs1NQ4LeCuBQKaAmFehlrckOpgQSrZMHvHbxGDi',
-				'realm' => 'wbaee692ec34'
+				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
+				'realm' => 'wbf6129eb679'
 			)
 		),
 		array(
@@ -222,8 +222,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$0iB8lSZnl9c6C9Bs1NQ4LeCuBQKaAmFehlrckOpgQSrZMHvHbxGDi',
-				'realm' => 'wbaee692ec34'
+				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
+				'realm' => 'wbf6129eb679'
 			)
 		),
 		array(
@@ -258,8 +258,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$0iB8lSZnl9c6C9Bs1NQ4LeCuBQKaAmFehlrckOpgQSrZMHvHbxGDi',
-				'realm' => 'wbaee692ec34'
+				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
+				'realm' => 'wbf6129eb679'
 			)
 		),
 		array(
@@ -278,8 +278,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$0iB8lSZnl9c6C9Bs1NQ4LeCuBQKaAmFehlrckOpgQSrZMHvHbxGDi',
-				'realm' => 'wbaee692ec34'
+				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
+				'realm' => 'wbf6129eb679'
 			)
 		),
 		array(
@@ -298,8 +298,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$0iB8lSZnl9c6C9Bs1NQ4LeCuBQKaAmFehlrckOpgQSrZMHvHbxGDi',
-				'realm' => 'wbaee692ec34'
+				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
+				'realm' => 'wbf6129eb679'
 			)
 		),
 		array(
@@ -326,8 +326,8 @@ class PluginDescriptorHandler {
 			'type' => 0,
 			'auth' => array(
 				'login' => '4242',
-				'hash' => '$2y$10$0iB8lSZnl9c6C9Bs1NQ4LeCuBQKaAmFehlrckOpgQSrZMHvHbxGDi',
-				'realm' => 'wbaee692ec34'
+				'hash' => '$2y$10$kZTUTIvmjM6eYKSgURsMFumofEX2N35OExfjOf.8FDTi50/wrKysS',
+				'realm' => 'wbf6129eb679'
 			)
 		)
 	);
@@ -403,7 +403,7 @@ class PluginDescriptorHandler {
 	$langs = null;
 	$def_lang = null;
 	$base_lang = 'en';
-	$site_id = 'c2c09322';
+	$site_id = 'a6bf24d62389c5c29a904041a1dc6f8f9524fe4cc2e47b79f80bba06ae154069cfd05c7cbb53bf4c';
 	${'sitemapUrls'} = array(
 		'https://georgedreemer.com/',
 		'https://georgedreemer.com/work/thoughtbubble',

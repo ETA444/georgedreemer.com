@@ -8,7 +8,7 @@ George Dreemer is a serial entrepreneur working across full-stack development, d
 
 ## What is his technical stack?
 
-Languages: Python, R, PHP, JavaScript, HTML, CSS, Bash / Zsh, Ruby, SQL and Stata. Python libraries: pandas, NumPy, SciPy, scikit-learn, scikit-optimize, category-encoders, PyTorch and HuggingFace Hub, among others. Full groups are in [cv.json](https://georgedreemer.com/cv.json).
+Languages: Python, R, PHP, JavaScript, HTML, CSS, Bash / Zsh, Ruby, SQL and Stata. Python libraries: pandas, NumPy, SciPy, scikit-learn, scikit-optimize, category-encoders, PyTorch and Hugging Face Hub, among others. Full groups are in [cv.json](https://georgedreemer.com/cv.json).
 
 ## What is DataSafari?
 

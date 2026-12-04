@@ -28,8 +28,8 @@
 
 			<?php if (empty($wbWhitelabel)): ?>	<meta name="generator" content="Site.pro Builder" />
 	<?php else: ?>	<meta name="generator" content="Website Builder" />
-	<?php endif; ?>			<link href="css/common-bundle.css?ts=20261126215929" rel="preload" type="text/css" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
-	<link href="css/a1a213afe21f008f4843ef0ce17d5b56-bundle.css?ts=20261126215929" rel="preload" type="text/css" id="wb-page-stylesheet" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
+	<?php endif; ?>			<link href="css/common-bundle.css?ts=4192adf95259329958a63cb30e27f113" rel="preload" type="text/css" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
+	<link href="css/a1a213afe21f008f4843ef0ce17d5b56-bundle.css?ts=4192adf95259329958a63cb30e27f113" rel="preload" type="text/css" id="wb-page-stylesheet" as="style" onload="this.onload=null;this.rel=&#039;stylesheet&#039;" />
 	<ga-code/><!-- Global: identity & crawling -->
 <meta name="author" content="George Dreemer">
 <meta name="robots" content="max-image-preview:large, max-snippet:-1">
@@ -71,6 +71,18 @@
 <meta name="description" content="SkipSchoolMakeMoney (SSMM) was a streetwear brand founded by George Dreemer, growing to 12,000+ Instagram followers, 20+ collections, and 1000s of orders across three continents.">
 <meta name="keywords" content="SkipSchoolMakeMoney, SSMM, George Dreemer, streetwear brand, underground streetwear, meme marketing, Clout Cards, Shopify store, brand founder, e-commerce entrepreneur, self-taught entrepreneur">
 <link rel="canonical" href="https://georgedreemer.com/work/skipschoolmakemoney">
+<!-- i18n:hreflang:start -->
+<link rel="alternate" hreflang="en" href="https://georgedreemer.com/work/skipschoolmakemoney">
+<link rel="alternate" hreflang="nl" href="https://georgedreemer.com/nl/work/skipschoolmakemoney">
+<link rel="alternate" hreflang="fr" href="https://georgedreemer.com/fr/work/skipschoolmakemoney">
+<link rel="alternate" hreflang="de" href="https://georgedreemer.com/de/work/skipschoolmakemoney">
+<link rel="alternate" hreflang="he" href="https://georgedreemer.com/he/work/skipschoolmakemoney">
+<link rel="alternate" hreflang="ar" href="https://georgedreemer.com/ar/work/skipschoolmakemoney">
+<link rel="alternate" hreflang="bg" href="https://georgedreemer.com/bg/work/skipschoolmakemoney">
+<link rel="alternate" hreflang="ru" href="https://georgedreemer.com/ru/work/skipschoolmakemoney">
+<link rel="alternate" hreflang="zh-Hans" href="https://georgedreemer.com/zh/work/skipschoolmakemoney">
+<link rel="alternate" hreflang="x-default" href="https://georgedreemer.com/work/skipschoolmakemoney">
+<!-- i18n:hreflang:end -->
 <link rel="alternate" type="text/markdown" href="https://georgedreemer.com/work/skipschoolmakemoney.md">
 <link rel="describedby" href="https://georgedreemer.com/llms.txt">
 
@@ -201,7 +213,7 @@
 <!-- Components -->
 <link rel="stylesheet" href="../css/components/fade-in.css">
 <link rel="stylesheet" href="../css/components/section-label.css">
-<link rel="stylesheet" href="../css/components/site-shell.css?v=6">
+<link rel="stylesheet" href="../css/components/site-shell.css?v=8">
 
 <link rel="stylesheet" href="../css/components/context-block.css">
 <link rel="stylesheet" href="../css/components/sc.css">
@@ -218,7 +230,7 @@
 <script data-custom-script="true" async src="https://www.instagram.com/embed.js"></script>
 
 <!-- Page behavior -->
-<script data-custom-script="true" type="module" src="../js/pages/work/skipschoolmakemoney.js?v=10"></script>	
+<script data-custom-script="true" type="module" src="../js/pages/work/skipschoolmakemoney.js?v=12"></script>	
 	<!--[if lt IE 9]>
 	<script src="js/html5shiv.min.js"></script>
 	<![endif]-->
@@ -248,11 +260,11 @@
 
 
 <body class="site site-lang-en<?php if (isset($wbPopupMode) && $wbPopupMode) echo ' popup-mode'; ?> " <?php ?>><main class="main-content" role="main" data-page="skipschoolmakemoney">
-    
+
     <h1 class="screenreader-only">
       SkipSchoolMakeMoney — Streetwear Brand
     </h1>
-    
+
     <!-- ============================================================
         ELEMENT 1 — CONTEXT BLOCK
     ============================================================ -->
@@ -271,23 +283,23 @@
           streetwear, music and meme culture.</p>
       </div>
     </section>
-    
+
     <!-- ============================================================
         ELEMENT 2 — SNAPSHOT CARD
     ============================================================ -->
     <section aria-label="Intro: Experience Snapshot" class="fade-in">
-    
+
       <h2 class="screenreader-only">Experience Snapshot</h2>
-    
+
       <div class="snapshot-card" data-domain="growth">
-    
+
         <div class="snapshot-card__tab">
           <span class="snapshot-card__tab-logo" style="background:black; filter: invert(1);" data-gd-identity-logo="skipschoolmakemoney" aria-hidden="true"></span>
           <span class="snapshot-card__tab-text">
             <span class="snapshot-card__tab-name">SkipSchoolMakeMoney</span>
           </span>
         </div>
-    
+
         <dl class="snapshot-card__meta">
           <div class="snapshot-item snapshot-item--prominent">
             <dt class="snapshot-item__key">Role</dt>
@@ -314,11 +326,11 @@
             </dd>
           </div>
         </dl>
-    
+
         <div class="snapshot-card__divider"></div>
-    
+
         <h3 class="snapshot-card__highlights-label">Highlights</h3>
-    
+
         <ul class="snapshot-card__chips">
           <li class="achievement-chip" data-domain="product">
             <span class="achievement-chip__dot"></span>Designed 20+ collections, amounting to 200+ individual designs
@@ -382,17 +394,17 @@
             <span class="achievement-chip__dot"></span>Won the Grinspoon Recognition Award for Entrepreneurial Spirit
           </li>
         </ul>
-    
+
       </div>
     </section>
-    
+
     <!-- ============================================================
         ELEMENT 3 — IN NUMBERS / STAT COUNTER
     ============================================================ -->
     <section aria-label="Intro: Experience In Numbers" class="stat-counter-section fade-in">
-    
+
       <h2 class="screenreader-only">In Numbers</h2>
-    
+
       <dl class="stat-counter">
         <div class="stat-counter__item" data-target="200" data-suffix="+" data-domain="product">
           <dt class="stat-counter__number" aria-live="polite">200+</dt>
@@ -411,9 +423,9 @@
           <dd class="stat-counter__label">Orders fulfilled</dd>
         </div>
       </dl>
-    
+
     </section>
-    
+
     <!-- ============================================================
         ELEMENT 4 — STACK BADGE GRID
     ============================================================ -->
@@ -423,7 +435,7 @@
         <span class="section-label__line" aria-hidden="true"></span>
       </div>
       <div class="stack-grid">
-    
+
         <!-- Design & Creative -->
         <div class="stack-group">
           <h3 class="stack-group__label">Design &amp; Creative</h3>
@@ -454,7 +466,7 @@
             </li>
           </ul>
         </div>
-    
+
         <!-- Marketing & Growth -->
         <div class="stack-group">
           <h3 class="stack-group__label">Marketing &amp; Growth</h3>
@@ -493,7 +505,7 @@
             </li>
           </ul>
         </div>
-    
+
         <!-- Web & Commerce -->
         <div class="stack-group">
           <h3 class="stack-group__label">Web &amp; Commerce</h3>
@@ -508,7 +520,7 @@
             </li>
           </ul>
         </div>
-    
+
         <!-- Code -->
         <div class="stack-group">
           <h3 class="stack-group__label">Code</h3>
@@ -523,20 +535,20 @@
             </li>
           </ul>
         </div>
-    
+
       </div>
     </section>
-    
+
     <!-- ============================================================
          ELEMENT 5 — ABILITY CARD GRID
     ============================================================ -->
     <section id="abilities" data-nav="Abilities" aria-label="Abilities" class="fade-in">
-    
+
       <div class="section-label">
         <h2 class="section-label__text">Abilities</h2>
         <span class="section-label__line" aria-hidden="true"></span>
       </div>
-    
+
       <p class="screenreader-only">Ability Domains</p>
       <ul class="ability-legend" aria-label="Ability domains">
         <li class="ability-legend__item ability-legend__item--engineering">
@@ -552,13 +564,13 @@
           <span class="ability-legend__dot"></span>Data
         </li>
       </ul>
-    
+
       <ul class="ability-grid" id="e5-ability-grid" role="list">
-    
+
         <li class="ability-card fade-in" data-domain="product">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="shirt"></i></div>
           <h3 class="ability-card__title">Brand &amp; Collection Design</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
@@ -566,7 +578,7 @@
             underground streetwear universe, designing and releasing 20+ collections that grew into several hundred
             individual graphics, garments, and visual concepts. Every drop had to feel culturally sharp, visually
             distinct, and native to the world of underground fashion, music, and meme culture.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -576,11 +588,11 @@
             <li class="ability-tag">Production Coordination</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="growth">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="trending-up"></i></div>
           <h3 class="ability-card__title">Viral Growth &amp; Audience Building</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
@@ -588,7 +600,7 @@
             organic growth strategies built on meme marketing, giveaways, influencer collaborations, and constant
             experimentation with what actually triggered engagement. The result was a highly active audience that drove
             hundreds to thousands of comments per post, thousands of likes, and real demand across multiple drops.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -598,11 +610,11 @@
             <li class="ability-tag">Campaign Automation</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="growth">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="megaphone"></i></div>
           <h3 class="ability-card__title">Influencer, Music &amp; Culture Positioning</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
@@ -611,7 +623,7 @@
             identity. Collaborations and organic placements with names like Lil Peep, Pouya, Fat Nick, CA$HRINA, Lil
             Johnnie, and others helped position SSMM inside the cultural conversation rather than outside it as just
             another apparel shop.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -621,11 +633,11 @@
             <li class="ability-tag">Cultural Positioning</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="product">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="camera"></i></div>
           <h3 class="ability-card__title">Creative Direction &amp; Content Production</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
@@ -633,7 +645,7 @@
             photographers, models, locations, styling, and deliverables to give each collection a world around it. This
             turned SSMM from a product catalog into a lifestyle brand with visuals strong enough to travel across feeds,
             campaigns, and fan communities.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -644,11 +656,11 @@
             <li class="ability-tag">Campaign Asset Production</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="engineering">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="shopping-bag"></i></div>
           <h3 class="ability-card__title">Storefronts, Fulfillment &amp; Commerce Ops</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
@@ -656,7 +668,7 @@
             five end-to-end site redesigns while handling the operational layer behind the scenes. On the back end, I
             coordinated manufacturing across the US East and West coasts before expanding into the UK and China, and
             managed packaging, shipping, and customer fulfillment for orders reaching three continents.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -666,11 +678,11 @@
             <li class="ability-tag">Customer Experience Management</li>
           </ul>
         </li>
-    
+
         <li class="ability-card fade-in" data-domain="data">
           <div class="ability-card__icon" aria-hidden="true"><i data-lucide="bar-chart-3"></i></div>
           <h3 class="ability-card__title">Campaign Tracking &amp; Iteration</h3>
-    
+
           <p class="screenreader-only">
             Ability description:
           </p>
@@ -678,7 +690,7 @@
             feedback loops to make SSMM more intelligent over time — what to launch, how to message it, where to push
             it, and what audiences were responding. That included maintaining Shopify, Mailchimp, and Google Analytics
             as the decision layer behind launches, promotions, post-purchase communication, and customer retention.</p>
-    
+
           <p class="screenreader-only">
             Skills developed through this ability:
           </p>
@@ -688,10 +700,10 @@
             <li class="ability-tag">Campaign Strategy</li>
           </ul>
         </li>
-    
+
       </ul>
     </section>
-    
+
     <!-- ============================================================
         ELEMENT 6 — WORKS CARD GRID
     ============================================================ -->
@@ -700,9 +712,9 @@
         <h2 class="section-label__text">Works</h2>
         <span class="section-label__line" aria-hidden="true"></span>
       </div>
-    
+
       <ul class="evidence-grid">
-    
+
         <!-- Card 1 — Product / collections -->
         <li class="evidence-card" data-domain="product">
           <div class="evidence-card__slides">
@@ -783,7 +795,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 2 — Product / creative direction -->
         <li class="evidence-card" data-domain="product">
           <div class="evidence-card__slides">
@@ -851,7 +863,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 3 — Growth / meme marketing -->
         <li class="evidence-card" data-domain="growth">
           <div class="evidence-card__slides">
@@ -916,7 +928,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 4 — Growth / influencer positioning -->
         <li class="evidence-card" data-domain="growth">
           <div class="evidence-card__slides">
@@ -981,7 +993,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 5 — Engineering / storefronts -->
         <li class="evidence-card" data-domain="engineering">
           <div class="evidence-card__slides">
@@ -1037,7 +1049,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 6 — Engineering / operations -->
         <li class="evidence-card" data-domain="engineering">
           <div class="evidence-card__slides">
@@ -1070,7 +1082,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 7 — Data -->
         <li class="evidence-card" data-domain="data">
           <div class="evidence-card__video">
@@ -1099,7 +1111,7 @@
             </ul>
           </div>
         </li>
-    
+
         <!-- Card 8 — Growth / credibility -->
         <li class="evidence-card" data-domain="growth">
           <div class="evidence-card__slides">
@@ -1130,10 +1142,10 @@
             </ul>
           </div>
         </li>
-    
+
       </ul>
     </section>
-    
+
     <!-- ============================================================
         ELEMENT 7 — IN DEPTH ACCORDION
     ============================================================ -->
@@ -1142,9 +1154,9 @@
         <h2 class="section-label__text">In Depth</h2>
         <span class="section-label__line" aria-hidden="true"></span>
       </div>
-    
+
       <ul class="story-accordion" role="list">
-    
+
         <!-- Item 1: Growth — origin of meme marketing -->
         <li class="story-accordion__item" data-domain="growth" role="listitem">
           <button class="story-accordion__trigger" aria-expanded="true" aria-controls="story-panel-1">
@@ -1196,7 +1208,7 @@
             </div>
           </div>
         </li>
-    
+
         <!-- Item 2: Product — Clout Cards -->
         <li class="story-accordion__item" data-domain="product" role="listitem">
           <button class="story-accordion__trigger" aria-expanded="false" aria-controls="story-panel-2">
@@ -1255,7 +1267,7 @@
             </div>
           </div>
         </li>
-    
+
         <!-- Item 3: Growth — the missed meeting -->
         <li class="story-accordion__item" data-domain="growth" role="listitem">
           <button class="story-accordion__trigger" aria-expanded="false" aria-controls="story-panel-3">
@@ -1291,7 +1303,7 @@
             </div>
           </div>
         </li>
-    
+
         <!-- Item 4: Product — NYC photoshoot -->
         <li class="story-accordion__item" data-domain="product" role="listitem">
           <button class="story-accordion__trigger" aria-expanded="false" aria-controls="story-panel-4">
@@ -1333,10 +1345,10 @@
             </div>
           </div>
         </li>
-    
+
       </ul>
     </section>
-    
+
     <!-- ============================================================
             ELEMENT 8 — INSTAGRAM SCROLLER
     ============================================================ -->
@@ -1345,10 +1357,10 @@
         <h2 class="section-label__text">On Instagram</h2>
         <span class="section-label__line" aria-hidden="true"></span>
       </div>
-    
+
       <div class="ig-scroller">
         <ul class="ig-scroller__track" data-ig-track>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/BvaBTEkA1kP/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1373,7 +1385,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BvaBTEkA1kP reel</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BgZPR__g-m5/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1398,7 +1410,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BgZPR__g-m5</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BmWaOtflhVd/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1423,7 +1435,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BmWaOtflhVd</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BnMRJspFUfz/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1448,7 +1460,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BnMRJspFUfz</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/Boe8KrZBntP/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1473,7 +1485,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for Boe8KrZBntP</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BmEfHpBF0q2/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1498,7 +1510,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BmEfHpBF0q2</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/Bno7-yRFQFZ/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1523,7 +1535,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for Bno7-yRFQFZ</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BgRiuS8Adlv/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1548,7 +1560,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BgRiuS8Adlv</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BeoGFN3h-Hk/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1573,7 +1585,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BeoGFN3h-Hk</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BaHgM8nh5Pp/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1598,7 +1610,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BaHgM8nh5Pp</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BZl5723hZPZ/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1623,7 +1635,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BZl5723hZPZ</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BZ9Qw4Mhf5X/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1648,7 +1660,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BZ9Qw4Mhf5X</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BZjsrEghRjG/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1673,7 +1685,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BZjsrEghRjG</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BS4HPQzhaa3/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1698,7 +1710,7 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BS4HPQzhaa3</p-->
           </li>
-    
+
           <li class="ig-scroller__item">
             <div class="ig-scroller__embed">
               <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/BQYtm1DgEHp/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%;">
@@ -1723,9 +1735,9 @@
             </div>
             <!--p class="ig-scroller__caption">placeholder caption for BQYtm1DgEHp</p-->
           </li>
-    
+
         </ul>
-    
+
         <div class="ig-scroller__nav">
           <button class="ig-scroller__nav-btn" data-ig-prev aria-label="Scroll to previous post">
             <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -1752,7 +1764,7 @@
 				}
 			});
 			});</script></div></div></div></div><script src="js/jquery-3.5.1.min.js" type="text/javascript"></script>
-	<script src="js/common-bundle.js?ts=20261126215929" type="text/javascript" defer></script>{{hr_out}}<script>
+	<script src="js/common-bundle.js?ts=4192adf95259329958a63cb30e27f113" type="text/javascript" defer></script>{{hr_out}}<script>
     document.addEventListener('DOMContentLoaded', function () {
         window._spDefer.done();
     });
