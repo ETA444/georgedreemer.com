@@ -66,6 +66,12 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\.georgedreemer\.com [NC]
 RewriteRule ^(.*)$ https://georgedreemer.com/$1 [R=301,L]
 
+# ── Serve real files directly ──────────────────────────────────
+# Site Builder's publish appends a rule that sends every /css/ and /js/
+# request to its router, even for files that exist; stop here first.
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
 # ── Browser caching ────────────────────────────────────────────
 <IfModule mod_expires.c>
     ExpiresActive On
