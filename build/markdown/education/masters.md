@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/education/masters"
 markdown_url: "https://georgedreemer.com/education/masters.md"
 language: "en"
 source: "dev_html/education/masters.html"
-source_sha256: "f31607ec406985acfcf6ce7fdbd2a90289e61891a5bdb282f64cf80fabf949d0"
+source_sha256: "7f27b266531df94909f846b05e79779690fcd69ea1585c5f9ec623730ee46a4b"
 ---
 
 # MSc Marketing Analytics & Data Science — University of Groningen

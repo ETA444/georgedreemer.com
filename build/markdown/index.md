@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/"
 markdown_url: "https://georgedreemer.com/index.md"
 language: "en"
 source: "dev_html/index.html"
-source_sha256: "6b07d342c993191a499078539935301fbd771431adba0bdd3c8e9f33352299e5"
+source_sha256: "6b897da3e33ec83ff4c06e275abc52dba7b04bf4eea05f98e014c68d76cf8bc6"
 ---
 
 # George Dreemer — Data Scientist, Developer and Entrepreneur
