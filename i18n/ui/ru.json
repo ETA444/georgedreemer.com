@@ -85,5 +85,10 @@
   "Explore the earlier business and marketing foundation behind this analytical specialisation.": "Узнайте о более ранней базе в бизнесе и маркетинге, на которой построена эта аналитическая специализация.",
   "See the clothing venture behind the brand, commerce, and creative-production work described here.": "Посмотрите бренд одежды, стоящий за описанной здесь работой над брендом, продажами и креативным производством.",
   "Explore the social product behind the development and early-community work described here.": "Узнайте о социальном продукте, стоящем за описанной здесь разработкой и работой с первым сообществом.",
-  "Follow the progression from business and marketing into analytics and data science.": "Проследите путь от бизнеса и маркетинга к аналитике и data science."
+  "Follow the progression from business and marketing into analytics and data science.": "Проследите путь от бизнеса и маркетинга к аналитике и data science.",
+  "Illustrative context reset to its starting values.": "Иллюстративный контекст сброшен к исходным значениям.",
+  "{label} updated to {option}. Context summary updated.": "{label}: выбрано «{option}». Сводка контекста обновлена.",
+  "Attribute": "Атрибут",
+  "Showing {heading}.": "Показано: {heading}.",
+  "This figure could not be loaded. Use the link below to open it directly.": "Не удалось загрузить этот рисунок. Откройте его напрямую по ссылке ниже."
 }

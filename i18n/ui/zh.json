@@ -85,5 +85,10 @@
   "Explore the earlier business and marketing foundation behind this analytical specialisation.": "了解这一分析方向专业背后更早的商业与营销基础。",
   "See the clothing venture behind the brand, commerce, and creative-production work described here.": "查看这里所述品牌、电商与创意制作工作背后的服装创业项目。",
   "Explore the social product behind the development and early-community work described here.": "了解这里所述开发与早期社区工作背后的社交产品。",
-  "Follow the progression from business and marketing into analytics and data science.": "跟随从商业与营销走向分析与数据科学的历程。"
+  "Follow the progression from business and marketing into analytics and data science.": "跟随从商业与营销走向分析与数据科学的历程。",
+  "Illustrative context reset to its starting values.": "示例情境已重置为初始值。",
+  "{label} updated to {option}. Context summary updated.": "{label} 已更新为 {option}。情境摘要已更新。",
+  "Attribute": "属性",
+  "Showing {heading}.": "正在显示：{heading}。",
+  "This figure could not be loaded. Use the link below to open it directly.": "无法加载此图。请使用下方链接直接打开。"
 }

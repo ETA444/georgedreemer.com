@@ -85,5 +85,10 @@
   "Explore the earlier business and marketing foundation behind this analytical specialisation.": "اكتشف الأساس السابق في الأعمال والتسويق وراء هذا التخصص التحليلي.",
   "See the clothing venture behind the brand, commerce, and creative-production work described here.": "شاهد مشروع الملابس وراء أعمال العلامة التجارية والتجارة والإنتاج الإبداعي الموصوفة هنا.",
   "Explore the social product behind the development and early-community work described here.": "اكتشف المنتج الاجتماعي وراء أعمال التطوير وبناء المجتمع الأول الموصوفة هنا.",
-  "Follow the progression from business and marketing into analytics and data science.": "تابع الانتقال من الأعمال والتسويق إلى التحليلات وعلم البيانات."
+  "Follow the progression from business and marketing into analytics and data science.": "تابع الانتقال من الأعمال والتسويق إلى التحليلات وعلم البيانات.",
+  "Illustrative context reset to its starting values.": "أُعيد ضبط السياق التوضيحي إلى قيمه الأولية.",
+  "{label} updated to {option}. Context summary updated.": "تم تحديث {label} إلى {option}. تم تحديث ملخص السياق.",
+  "Attribute": "السمة",
+  "Showing {heading}.": "يُعرض الآن: {heading}.",
+  "This figure could not be loaded. Use the link below to open it directly.": "تعذّر تحميل هذا الشكل. استخدم الرابط أدناه لفتحه مباشرة."
 }

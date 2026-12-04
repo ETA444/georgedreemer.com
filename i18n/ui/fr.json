@@ -85,5 +85,10 @@
   "Explore the earlier business and marketing foundation behind this analytical specialisation.": "Découvrez les bases antérieures en business et marketing derrière cette spécialisation analytique.",
   "See the clothing venture behind the brand, commerce, and creative-production work described here.": "Découvrez la marque de vêtements derrière le travail de marque, de commerce et de production créative décrit ici.",
   "Explore the social product behind the development and early-community work described here.": "Découvrez le produit social derrière le travail de développement et de première communauté décrit ici.",
-  "Follow the progression from business and marketing into analytics and data science.": "Suivez le parcours du business et du marketing vers l’analytique et la data science."
+  "Follow the progression from business and marketing into analytics and data science.": "Suivez le parcours du business et du marketing vers l’analytique et la data science.",
+  "Illustrative context reset to its starting values.": "Contexte illustratif réinitialisé à ses valeurs de départ.",
+  "{label} updated to {option}. Context summary updated.": "{label} mis à jour : {option}. Résumé du contexte mis à jour.",
+  "Attribute": "Attribut",
+  "Showing {heading}.": "Affichage : {heading}.",
+  "This figure could not be loaded. Use the link below to open it directly.": "Cette figure n'a pas pu être chargée. Utilisez le lien ci-dessous pour l'ouvrir directement."
 }

@@ -8,5 +8,5 @@ import '../../components/works-card.js';
 
 // sections
 import '../../sections/masters-grades.js';
-import '../../sections/masters-thesis.js';
+import '../../sections/masters-thesis.js?v=2';
 import '../../sections/masters-madsmadlad.js';

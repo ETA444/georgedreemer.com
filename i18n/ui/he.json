@@ -85,5 +85,10 @@
   "Explore the earlier business and marketing foundation behind this analytical specialisation.": "גלו את הבסיס המוקדם בעסקים ובשיווק שמאחורי ההתמחות האנליטית הזו.",
   "See the clothing venture behind the brand, commerce, and creative-production work described here.": "ראו את מיזם הביגוד שמאחורי עבודת המותג, המסחר וההפקה היצירתית שמתוארת כאן.",
   "Explore the social product behind the development and early-community work described here.": "גלו את המוצר החברתי שמאחורי עבודת הפיתוח ובניית הקהילה המוקדמת שמתוארת כאן.",
-  "Follow the progression from business and marketing into analytics and data science.": "עקבו אחר המעבר מעסקים ושיווק לאנליטיקה ומדעי הנתונים."
+  "Follow the progression from business and marketing into analytics and data science.": "עקבו אחר המעבר מעסקים ושיווק לאנליטיקה ומדעי הנתונים.",
+  "Illustrative context reset to its starting values.": "ההקשר להמחשה אופס לערכי ההתחלה.",
+  "{label} updated to {option}. Context summary updated.": "{label} עודכן ל־{option}. סיכום ההקשר עודכן.",
+  "Attribute": "מאפיין",
+  "Showing {heading}.": "מוצג: {heading}.",
+  "This figure could not be loaded. Use the link below to open it directly.": "לא ניתן היה לטעון את האיור. השתמשו בקישור שלמטה כדי לפתוח אותו ישירות."
 }

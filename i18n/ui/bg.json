@@ -85,5 +85,10 @@
   "Explore the earlier business and marketing foundation behind this analytical specialisation.": "Разгледайте по-ранната основа в бизнеса и маркетинга зад тази аналитична специализация.",
   "See the clothing venture behind the brand, commerce, and creative-production work described here.": "Вижте бизнеса с дрехи зад описаната тук работа по марката, търговията и творческата продукция.",
   "Explore the social product behind the development and early-community work described here.": "Разгледайте социалния продукт зад описаната тук работа по разработката и ранната общност.",
-  "Follow the progression from business and marketing into analytics and data science.": "Проследете пътя от бизнеса и маркетинга към анализа и науката за данните."
+  "Follow the progression from business and marketing into analytics and data science.": "Проследете пътя от бизнеса и маркетинга към анализа и науката за данните.",
+  "Illustrative context reset to its starting values.": "Илюстративният контекст е върнат към началните стойности.",
+  "{label} updated to {option}. Context summary updated.": "{label} е променено на {option}. Обобщението на контекста е обновено.",
+  "Attribute": "Характеристика",
+  "Showing {heading}.": "Показано: {heading}.",
+  "This figure could not be loaded. Use the link below to open it directly.": "Тази фигура не можа да се зареди. Използвайте връзката по-долу, за да я отворите директно."
 }
