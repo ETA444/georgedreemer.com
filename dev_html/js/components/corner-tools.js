@@ -182,8 +182,8 @@
         return ok || Boolean(navigator.clipboard);
     }
 
-    /* Trigger: the five marks crossfade once (about 2.5s each), then rest on
-       Grok. Plays again after the panel closes. Static Grok when motion is reduced. */
+    /* Trigger: the five marks crossfade in a loop. Grok rests about 2s, each
+       other mark about 2.5s, then back to Grok. Static Grok when motion is reduced. */
     function triggerIcon() {
         return `<span class="gd-corner__marks">${TOOLS.map(([key], i) =>
             `<span class="gd-corner__mark" data-mark="${key}"${i === 0 ? " data-on" : ""}>${LOGOS[key](`gd-mark-${key}`)}</span>`
@@ -197,15 +197,15 @@
         clearTimeout(cycleTimer);
         const marks = [...button.querySelectorAll(".gd-corner__mark")];
         const show = (n) => marks.forEach((m, i) => m.toggleAttribute("data-on", i === n));
+        let n = 0;
         show(0);
         if (still.matches) return;
-        let n = 0;
         const step = () => {
-            n += 1;
-            show(n % marks.length);
-            if (n < marks.length) cycleTimer = setTimeout(step, 2500);
+            n = (n + 1) % marks.length;
+            show(n);
+            cycleTimer = setTimeout(step, n === 0 ? 2000 : 2500);
         };
-        cycleTimer = setTimeout(step, 2500);
+        cycleTimer = setTimeout(step, 2000);
     }
 
     function askCorner() {
@@ -246,7 +246,7 @@
         const node = corner("end", "ask", T("Ask an AI about George"), triggerIcon(), [list(links), details]);
         const button = node.querySelector(".gd-corner__button");
         cycle(button);
-        node.addEventListener("gd-corner-close", () => cycle(button));
+        still.addEventListener?.("change", () => cycle(button));
         return node;
     }
 
