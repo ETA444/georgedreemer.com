@@ -9,7 +9,7 @@
  * Data (languages, published pages, UI strings) comes from i18n-data.js,
  * which scripts/build-i18n.py generates. Edit i18n/ui/*.json, not the data file.
  */
-import DATA from "./i18n-data.js?v=2";
+import DATA from "./i18n-data.js?v=3";
 
 const SITE = "https://georgedreemer.com";
 const root = document.documentElement;
