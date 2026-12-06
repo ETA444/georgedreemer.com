@@ -116,16 +116,30 @@
           "pandas",
           "NumPy",
           "SciPy",
-          "scikit-learn"
+          "scikit-learn",
+          "scikit-optimize",
+          "category-encoders",
+          "Matplotlib",
+          "seaborn",
+          "statsmodels",
+          "Levenshtein"
         ],
         "Dev Toolchain": [
           "pytest",
+          "tox",
           "Sphinx",
           "Read the Docs",
           "PyPI",
           "Poetry",
           "Setuptools",
-          "GitHub Actions"
+          "GitHub Actions",
+          "Coverage.py",
+          "Bandit",
+          "Safety",
+          "Twine",
+          "bump2version",
+          "Cookiecutter",
+          "Furo"
         ],
         "Dev Tools & IDEs": [
           "VS Code",

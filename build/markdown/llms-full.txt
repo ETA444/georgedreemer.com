@@ -3115,9 +3115,23 @@ Data Safari
 
 - scikit-learn
 
+- scikit-optimize
+
+- category-encoders
+
+- Matplotlib
+
+- seaborn
+
+- statsmodels
+
+- Levenshtein
+
 ### Dev Toolchain
 
 - pytest
+
+- tox
 
 - Sphinx
 
@@ -3130,6 +3144,20 @@ Data Safari
 - Setuptools
 
 - GitHub Actions
+
+- Coverage.py
+
+- Bandit
+
+- Safety
+
+- Twine
+
+- bump2version
+
+- Cookiecutter
+
+- Furo
 
 ### Dev Tools & IDEs
 
