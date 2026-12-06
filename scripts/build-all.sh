@@ -7,12 +7,13 @@ cd "$ROOT"
 PY=python3
 [[ -x .venv-markdown/bin/python ]] && PY=.venv-markdown/bin/python
 
-echo "1/6 translations"; "$PY" scripts/build-i18n.py
-echo "2/6 schema";       python3 scripts/schema.py
-echo "3/6 markdown";     bash scripts/build-markdown.sh
-echo "4/6 llms";         python3 scripts/build-llms.py
-echo "5/6 agent files";  python3 scripts/build-agent-files.py
-echo "6/6 tests"
+echo "1/7 stack icons";  "$PY" scripts/sync_stack_icons.py
+echo "2/7 translations"; "$PY" scripts/build-i18n.py
+echo "3/7 schema";       python3 scripts/schema.py
+echo "4/7 markdown";     bash scripts/build-markdown.sh
+echo "5/7 llms";         python3 scripts/build-llms.py
+echo "6/7 agent files";  python3 scripts/build-agent-files.py
+echo "7/7 tests"
 
 if [[ -x .venv-markdown/bin/python && -d tests ]]; then
   .venv-markdown/bin/python -m unittest discover -s tests

@@ -21,6 +21,26 @@ import json
 import re
 import sys
 from pathlib import Path
+import importlib.util as _ilu
+
+def _apply_stack_icons(html: str) -> str:
+    """Rewrite stack badge icons from seo/stack-icons.json; no-op if catalog missing."""
+    path = Path(__file__).with_name("sync_stack_icons.py")
+    spec = _ilu.spec_from_file_location("sync_stack_icons", path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Cannot load {path}")
+    if "sync_stack_icons" not in sys.modules:
+        mod = _ilu.module_from_spec(spec)
+        sys.modules["sync_stack_icons"] = mod
+        spec.loader.exec_module(mod)
+    else:
+        mod = sys.modules["sync_stack_icons"]
+    catalog = Path(__file__).resolve().parents[1] / "seo" / "stack-icons.json"
+    if not catalog.exists():
+        return html
+    updated, _ = mod.apply_to_html(html)
+    return updated
+
 
 from bs4 import BeautifulSoup, Comment, NavigableString
 
@@ -335,12 +355,12 @@ def main(argv=None) -> int:
             html, missing = render(key, lang, load(catalog_path(lang, key)), published)
             for english in missing:
                 errors.append(f"{lang}/{key}: untranslated: {english[:80]}")
-            outputs[SRC / lang / f"{key}.html"] = html
+            outputs[SRC / lang / f"{key}.html"] = _apply_stack_icons(html)
 
     for key in pages:
         path = SRC / f"{key}.html"
         langs = [c for c in TRANSLATED if key in published.get(c, [])]
-        outputs[path] = with_hreflang(path.read_text("utf-8"), key, langs)
+        outputs[path] = _apply_stack_icons(with_hreflang(path.read_text("utf-8"), key, langs))
     outputs[DATA_JS] = data_js(published)
 
     expected = set(outputs)

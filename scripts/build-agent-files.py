@@ -769,6 +769,7 @@ Hand-written static site for georgedreemer.com (HTML/CSS/JS + PHP shell, cPanel 
 
 ## Commands (repository root)
 - Everything: `bash scripts/build-all.sh`
+- Stack icons: `.venv-markdown/bin/python scripts/sync_stack_icons.py` (`--check`; `--extract` rebuilds the catalog from the landing page)
 - Translations (pages, hreflang, UI strings): `.venv-markdown/bin/python scripts/build-i18n.py` (`--check`; `--extract <lang> <page>` adds missing strings to a catalog)
 - Markdown twins + manifest: `bash scripts/build-markdown.sh` (`--check` to verify freshness)
 - llms.txt + llms-full.txt + deploy snippets: `python3 scripts/build-llms.py`
@@ -779,6 +780,7 @@ Hand-written static site for georgedreemer.com (HTML/CSS/JS + PHP shell, cPanel 
 ## Source of truth
 - Page content: `dev_html/**/*.html` (edit these), except the language folders below.
 - Translations: `i18n/pages/<lang>/<page>.json` and `i18n/ui/<lang>.json` map English text to translated text; `i18n/keep.txt` lists names that stay as written. Translations are machine-generated drafts until the owner reviews them.
+- Stack badge icons: `seo/stack-icons.json` (generated from the landing page by `sync_stack_icons.py --extract`; after changing a landing icon, re-extract, then rebuild). The apply step rewrites icons on every page, including generated language pages, and is also run at the end of `build-i18n.py`.
 - Structured data: `seo/schema/<page>_schema.json` (edit these, then `schema.py --embed --write`; never edit the JSON-LD inside the HTML).
 - AI guide: `seo/llms.txt` (hand-written).
 - Generated, never edit by hand: `build/markdown/*`, `build/agent/*`, `build/reports/*`, `dev_html/<lang>/*` (nl, fr, de, he, ar, bg, ru, zh), `dev_html/js/components/i18n-data.js`, and the `i18n:hreflang` block in English page heads.
