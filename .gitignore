@@ -122,4 +122,6 @@ CacheClip/
 *.aup3
 *.cpr
 *.rpp
-EOF
+
+# deploy zips uploaded to the server
+public_html/*.zip
