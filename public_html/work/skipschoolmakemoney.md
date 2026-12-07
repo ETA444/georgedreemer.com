@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/work/skipschoolmakemoney"
 markdown_url: "https://georgedreemer.com/work/skipschoolmakemoney.md"
 language: "en"
 source: "dev_html/work/skipschoolmakemoney.html"
-source_sha256: "cb194c47f5dc0f4f60e484157a0df198e13f4f6e91585162f26cf6e300ed4060"
+source_sha256: "ec5050428d59a1cd384964a06883106612224ad8ad46649fead1819effbcebd3"
 ---
 
 # SkipSchoolMakeMoney — Streetwear Brand

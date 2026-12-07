@@ -5,7 +5,7 @@ url: "https://georgedreemer.com/work/thoughtbubble"
 markdown_url: "https://georgedreemer.com/work/thoughtbubble.md"
 language: "en"
 source: "dev_html/work/thoughtbubble.html"
-source_sha256: "534370f4e676fb37705345e1e66dc2952e0bfb5b44a7d6ed4919cf9536272f48"
+source_sha256: "7a79d09df242932bc5af457c82306e742c930f197d4fa4c791cfc78cb4edad84"
 ---
 
 # thoughtbubble — Knowledge-First Social Network
