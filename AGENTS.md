@@ -37,7 +37,7 @@ Pages:
 - Every number or claim on a page is the owner's own and is treated as fact; do not rewrite or "improve" claims.
 - Run `bash scripts/build-all.sh` before every commit; commit sources and generated files together.
 - Translations keep names, product names, metrics and links exactly as in English; Markdown twins, llms files, cv.json and faq.md stay English.
-- `public_html/` is a server mirror synced by `scripts/cpanel-sync.sh` (it pulls with `--delete`; never generate into it).
+- `public_html/` is a server mirror synced by `scripts/cpanel-sync.sh` (it pulls with `--delete`; never generate into it). Do not commit `public_html/ncsitebuilder/` (Website Builder runtime and form secrets); it is gitignored and must stay on disk only.
 
 ## Data contract for assistants and job-search agents
 - Read in this order: `build/agent/cv.json` -> `build/agent/faq.md` -> `build/markdown/llms-full.txt` -> single page `.md` for detail.

@@ -20,6 +20,9 @@ error_log
 *.log
 *.bak
 
+# Namecheap Website Builder runtime (server-only; contains form secrets)
+public_html/ncsitebuilder/
+
 # Temp & cache
 tmp/
 cache/
@@ -33,7 +36,6 @@ Thumbs.db
 node_modules/
 vendor/
 
-cat >> .gitignore <<'EOF'
 
 # ── Graphic / creative SOURCE files (live on disk only, never committed) ──
 
